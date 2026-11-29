@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 480" role="img" aria-labelledby="title desc" lang="en" font-family="Arial, sans-serif">
+  <title id="title">Which revision can A credit with T42’s pass?</title>
+  <desc id="desc">Worker B reports that T42 passed the Taiwan address case. C traces pkg-17 to build-17 and revision 9c41d2e. Without a load record the tested revision is unknown. A checks the delivery record before counting the pass toward delivery B.</desc>
+  <rect x="1" y="1" width="1038" height="478" rx="7" fill="#f5f8fc" stroke="#b9cce3"/>
+  <g fill="#102743">
+    <text x="28" y="48" font-size="28" font-weight="600">Which revision can A credit with T42’s pass?</text>
+    <path d="M28 68 H92" stroke="#0078fc" stroke-width="4"/>
+    <text x="32" y="105" font-size="21" font-weight="600">Find the revision T42 tested</text>
+    <rect x="32" y="122" width="595" height="145" rx="7" fill="#fff" stroke="#b9cce3"/>
+    <text x="52" y="155" font-size="20" font-weight="600" fill="#0066d6">Worker B’s test summary</text>
+    <text x="52" y="184" font-size="19">T42 passed the Taiwan address case</text>
+    <path d="M52 201 H605" stroke="#b9cce3"/>
+    <text x="52" y="226" font-size="17" fill="#52657d">C checks the load log</text>
+    <text x="291" y="226" font-size="17" fill="#52657d">C checks the manifest and source record</text>
+    <text x="52" y="253" font-size="20">T42 loaded pkg-17</text>
+    <path d="M237 245 H271 M264 240 L271 245 L264 250" fill="none" stroke="#0066d6" stroke-width="2"/>
+    <text x="291" y="253" font-size="20">build-17 used 9c41d2e</text>
+    <path d="M632 194 H668 M661 189 L668 194 L661 199" fill="none" stroke="#0066d6" stroke-width="2"/>
+    <rect x="675" y="122" width="333" height="145" rx="7" fill="#e2efff" stroke="#b9cce3"/>
+    <text x="695" y="151" font-size="17" fill="#0066d6">Both records identify the same artifact</text>
+    <text x="695" y="180" font-size="20" font-weight="600">T42 passed on 9c41d2e</text>
+    <path d="M695 196 H988" stroke="#b9cce3"/>
+    <text x="695" y="221" font-size="17" fill="#52657d">No load record for T42</text>
+    <text x="695" y="250" font-size="20">T42 passed. Revision unknown.</text>
+
+    <text x="32" y="314" font-size="21" font-weight="600">Compare the tested and delivered revisions</text>
+    <rect x="32" y="330" width="595" height="122" rx="7" fill="#fff" stroke="#b9cce3"/>
+    <text x="52" y="367" font-size="20" font-weight="600" fill="#0066d6">Delivery B’s record</text>
+    <text x="52" y="405" font-size="20">Revision recorded by the implementer</text>
+    <text x="52" y="434" font-size="18" fill="#52657d">A compares it with the revision T42 tested: 9c41d2e</text>
+    <path d="M632 390 H668 M661 385 L668 390 L661 395" fill="none" stroke="#0066d6" stroke-width="2"/>
+    <rect x="675" y="330" width="333" height="122" rx="7" fill="#e2efff" stroke="#b9cce3"/>
+    <text x="695" y="355" font-size="17" fill="#0066d6">Revisions match</text>
+    <text x="695" y="380" font-size="20" font-weight="600">Delivery B passed this case</text>
+    <path d="M695 391 H988" stroke="#b9cce3"/>
+    <text x="695" y="415" font-size="17" fill="#52657d">Revisions differ</text>
+    <text x="695" y="441" font-size="20">No record for this case on B</text>
+  </g>
+</svg>

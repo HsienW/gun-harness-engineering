@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 480" role="img" aria-labelledby="title desc" lang="zh-TW" font-family="Microsoft JhengHei, Noto Sans TC, Geist, sans-serif">
+  <title id="title">T42 的「通過」，可以記在哪個版本名下？</title>
+  <desc id="desc">Worker B 的摘要記下 T42 通過台灣地址案例。C 對回 T42 載入的 pkg-17 與建置 build-17 的來源版本 9c41d2e。缺少載入紀錄時，實測版本待確認。查到實測版本後，A 再核對交付版本 B 的 revision。兩者相同才可將此案例的通過記在交付版本 B 名下。</desc>
+  <rect x="1" y="1" width="1038" height="478" rx="7" fill="#f5f8fc" stroke="#b9cce3"/>
+  <g fill="#102743">
+    <text x="28" y="48" font-size="28" font-weight="600">T42 的「通過」，可以記在哪個版本名下？</text>
+    <path d="M28 68 H92" stroke="#0078fc" stroke-width="4"/>
+    <text x="32" y="105" font-size="21" font-weight="600">先查 T42 實際測到哪一版</text>
+    <rect x="32" y="122" width="595" height="145" rx="7" fill="#fff" stroke="#b9cce3"/>
+    <text x="52" y="155" font-size="20" font-weight="600" fill="#0066d6">Worker B 的測試摘要</text>
+    <text x="52" y="184" font-size="19">T42 通過台灣地址案例</text>
+    <path d="M52 201 H605" stroke="#b9cce3"/>
+    <text x="52" y="226" font-size="17" fill="#52657d">C 查載入紀錄</text>
+    <text x="291" y="226" font-size="17" fill="#52657d">C 查產物清單與來源紀錄</text>
+    <text x="52" y="253" font-size="20">T42 載入 pkg-17</text>
+    <path d="M237 245 H271 M264 240 L271 245 L264 250" fill="none" stroke="#0066d6" stroke-width="2"/>
+    <text x="291" y="253" font-size="20">build-17 對應 9c41d2e</text>
+    <path d="M632 194 H668 M661 189 L668 194 L661 199" fill="none" stroke="#0066d6" stroke-width="2"/>
+    <rect x="675" y="122" width="333" height="145" rx="7" fill="#e2efff" stroke="#b9cce3"/>
+    <text x="695" y="151" font-size="17" fill="#0066d6">兩份紀錄對回同一產物</text>
+    <text x="695" y="180" font-size="20" font-weight="600">T42 在 9c41d2e 通過</text>
+    <path d="M695 196 H988" stroke="#b9cce3"/>
+    <text x="695" y="221" font-size="17" fill="#52657d">缺少 T42 的載入紀錄</text>
+    <text x="695" y="250" font-size="20">T42 通過，實測版本待確認</text>
+
+    <text x="32" y="314" font-size="21" font-weight="600">查到實測版本後，再核對交付版本</text>
+    <rect x="32" y="330" width="595" height="122" rx="7" fill="#fff" stroke="#b9cce3"/>
+    <text x="52" y="367" font-size="20" font-weight="600" fill="#0066d6">交付版本 B 的紀錄</text>
+    <text x="52" y="405" font-size="20">實作者登記的 revision</text>
+    <text x="52" y="434" font-size="18" fill="#52657d">A 將它與 T42 的實測版本 9c41d2e 比對</text>
+    <path d="M632 390 H668 M661 385 L668 390 L661 395" fill="none" stroke="#0066d6" stroke-width="2"/>
+    <rect x="675" y="330" width="333" height="122" rx="7" fill="#e2efff" stroke="#b9cce3"/>
+    <text x="695" y="355" font-size="17" fill="#0066d6">版本相同</text>
+    <text x="695" y="380" font-size="20" font-weight="600">交付版本 B 通過此案例</text>
+    <path d="M695 391 H988" stroke="#b9cce3"/>
+    <text x="695" y="415" font-size="17" fill="#52657d">版本不同</text>
+    <text x="695" y="441" font-size="20">交付版本 B 尚缺此案例的紀錄</text>
+  </g>
+</svg>
