@@ -1,5 +1,7 @@
 # A 獲准的操作，改派給 B 後還有效嗎？
 
+[English](./01-approval-after-reassignment.md) | [繁體中文](./01-approval-after-reassignment-zh-TW.md) | [简体中文](./01-approval-after-reassignment-zh-CN.md)
+
 假設維護者批准「由 Worker A 在指定工作區修改地址驗證函式一次」。A 離開後，協調者把同一筆 Task 指派給 B，交辦信裡附著原本的同意紀錄。B 已有工作可接，但這份批准點名的是 A。平台要在 B 寫入前查明兩件事：B 本身有沒有這項權限，以及原批准是否涵蓋這次操作。
 
 | 交辦改了哪一項 | 寫入前要查什麼 | 本例由誰決定 |
