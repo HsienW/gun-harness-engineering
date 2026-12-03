@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 520" role="img" aria-labelledby="title desc" lang="en" font-family="Arial, sans-serif">
+  <title id="title">Which revision should the verifier test after integration?</title>
+  <desc id="desc">Both workers start from revision B. A’s parsing fix lands in C. The integrator applies worker B’s patch to C to produce candidate D. The verifier tests both cases on D and reports D’s revision ID.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#0066d6"/>
+    </marker>
+  </defs>
+  <rect x="1" y="1" width="1038" height="518" rx="7" fill="#f5f8fc" stroke="#b9cce3"/>
+  <text x="28" y="48" font-size="28" font-weight="600" fill="#102743">Which revision should the verifier test after integration?</text>
+  <path d="M28 68 H92" stroke="#0078fc" stroke-width="4"/>
+
+  <g fill="none" stroke="#0066d6" stroke-width="2" stroke-linejoin="round">
+    <path d="M520 128 V146 H272 V163" marker-end="url(#arrow)"/>
+    <path d="M520 146 H768 V163" marker-end="url(#arrow)"/>
+    <path d="M272 253 V273 H405 V293" marker-end="url(#arrow)"/>
+    <path d="M768 253 V273 H635 V293" marker-end="url(#arrow)"/>
+    <path d="M520 363 V385" marker-end="url(#arrow)"/>
+  </g>
+
+  <g stroke="#b9cce3" rx="7">
+    <rect x="360" y="84" width="320" height="44" rx="7" fill="#fff"/>
+    <rect x="56" y="166" width="432" height="87" rx="7" fill="#fff"/>
+    <rect x="552" y="166" width="432" height="87" rx="7" fill="#fff"/>
+    <rect x="287" y="296" width="466" height="67" rx="7" fill="#e2efff"/>
+    <rect x="56" y="388" width="928" height="109" rx="7" fill="#fff"/>
+  </g>
+  <g text-anchor="middle" fill="#102743">
+    <text x="520" y="113" font-size="21" font-weight="600">Shared base: revision B</text>
+    <text x="272" y="199" font-size="21" font-weight="600" fill="#0066d6">Worker A fixes house number parsing</text>
+    <text x="272" y="232" font-size="19">A’s fix lands in revision C</text>
+    <text x="768" y="199" font-size="21" font-weight="600" fill="#0066d6">Worker B revises the error message</text>
+    <text x="768" y="232" font-size="19">Submits a patch based on revision B</text>
+    <text x="520" y="324" font-size="22" font-weight="600" fill="#0066d6">Candidate revision D</text>
+    <text x="520" y="350" font-size="18">The integrator applies worker B’s patch to revision C.</text>
+  </g>
+
+  <text x="78" y="417" font-size="19" font-weight="600" fill="#0066d6">Run both cases on D and report D’s revision ID.</text>
+  <path d="M78 430 H962 M462 444 V480" fill="none" stroke="#b9cce3"/>
+  <g font-size="21" fill="#102743">
+    <text x="78" y="468">House number 12-1 passes</text>
+    <text x="486" y="468" font-size="19">Missing number: reject and ask for a house number</text>
+  </g>
+</svg>
