@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 520" role="img" aria-labelledby="title desc" lang="zh-TW" font-family="Microsoft JhengHei, Noto Sans TC, sans-serif">
+  <title id="title">兩份修改整合後，驗證者要測哪一版？</title>
+  <desc id="desc">兩位 Worker 從版本 B 分頭修改。Worker A 的門牌解析修正先進入版本 C，整合者再把 Worker B 的錯誤提示差異套到 C，得到候選版本 D。驗證者在同一個 D 上核對兩個案例，並在回報附上 D 的 revision。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#0066d6"/>
+    </marker>
+  </defs>
+  <rect x="1" y="1" width="1038" height="518" rx="7" fill="#f5f8fc" stroke="#b9cce3"/>
+  <text x="28" y="48" font-size="28" font-weight="600" fill="#102743">兩份修改整合後，驗證者要測哪一版？</text>
+  <path d="M28 68 H92" stroke="#0078fc" stroke-width="4"/>
+
+  <g fill="none" stroke="#0066d6" stroke-width="2" stroke-linejoin="round">
+    <path d="M520 128 V146 H272 V163" marker-end="url(#arrow)"/>
+    <path d="M520 146 H768 V163" marker-end="url(#arrow)"/>
+    <path d="M272 253 V273 H405 V293" marker-end="url(#arrow)"/>
+    <path d="M768 253 V273 H635 V293" marker-end="url(#arrow)"/>
+    <path d="M520 363 V385" marker-end="url(#arrow)"/>
+  </g>
+
+  <g stroke="#b9cce3" rx="7">
+    <rect x="360" y="84" width="320" height="44" rx="7" fill="#fff"/>
+    <rect x="56" y="166" width="432" height="87" rx="7" fill="#fff"/>
+    <rect x="552" y="166" width="432" height="87" rx="7" fill="#fff"/>
+    <rect x="287" y="296" width="466" height="67" rx="7" fill="#e2efff"/>
+    <rect x="56" y="388" width="928" height="109" rx="7" fill="#fff"/>
+  </g>
+  <g text-anchor="middle" fill="#102743">
+    <text x="520" y="113" font-size="21" font-weight="600">共同起點：版本 B</text>
+    <text x="272" y="199" font-size="21" font-weight="600" fill="#0066d6">Worker A 修正門牌解析</text>
+    <text x="272" y="232" font-size="19">A 的修改先整合為版本 C</text>
+    <text x="768" y="199" font-size="21" font-weight="600" fill="#0066d6">Worker B 修改缺少門牌的提示</text>
+    <text x="768" y="232" font-size="19">交回以版本 B 為基底的差異</text>
+    <text x="520" y="324" font-size="22" font-weight="600" fill="#0066d6">候選版本 D</text>
+    <text x="520" y="350" font-size="18">整合者將 Worker B 的差異套到版本 C</text>
+  </g>
+
+  <text x="78" y="417" font-size="19" font-weight="600" fill="#0066d6">在同一個 D 上驗證，回報附上 D 的 revision</text>
+  <path d="M78 430 H962 M462 444 V480" fill="none" stroke="#b9cce3"/>
+  <g font-size="21" fill="#102743">
+    <text x="78" y="468">門牌 12-1號 通過</text>
+    <text x="486" y="468">缺少門牌時遭拒，並回傳「請填寫門牌」</text>
+  </g>
+</svg>
