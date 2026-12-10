@@ -4,6 +4,10 @@ Worker 重啟後仍出現在同一個終端視窗，舊程序的退出事件卻�
 
 [Foundations 基礎篇](./foundations/README-zh-TW.md) 從程序身分開始，接著追信件投遞、CLI 回合與重啟恢復。委派的授權、範圍與交付條件見 [Multi-Agent Harness](../multi-agent-harness/README-zh-TW.md)。
 
+## Execution Lifecycle 執行生命週期
+
+[Task 已改派給 B，A 的完成回報還算數嗎？](./execution-lifecycle/01-reassignment-and-late-replies-zh-TW.md)　沿著原交辦找回晚到的完成回信，核對報告適用的版本，以及哪一次交辦可以更新 Task 狀態。
+
 ## 實作參照
 
 * [munder-difflin](https://github.com/HarnessMD/munder-difflin)

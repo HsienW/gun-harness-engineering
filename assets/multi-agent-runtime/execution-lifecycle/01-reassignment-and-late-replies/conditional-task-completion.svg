@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 438" role="img" aria-labelledby="title desc" lang="zh-TW" font-family="Microsoft JhengHei, Noto Sans TC, sans-serif">
+  <title id="title">讀到 M1 之後，T17 改派了</title>
+  <desc id="desc">教學案例，時間由上往下。協調者讀取帳本時，T17 的有效交辦是 M1。協調者核對 A 的報告期間，另一筆改派已將 T17 交給 B，交辦變為 M2。協調者嘗試結案時，帳本在同一次寫入中核對現行交辦是否仍為 M1。條件不符，T17 維持 M2，A 的報告留在 M1。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#0066d6"/>
+    </marker>
+  </defs>
+  <rect x="1" y="1" width="758" height="436" rx="7" fill="#f5f8fc" stroke="#b9cce3"/>
+  <text x="28" y="47" font-size="28" font-weight="600" fill="#102743">讀到 M1 之後，T17 改派了</text>
+  <path d="M28 65 H92" stroke="#0078fc" stroke-width="4"/>
+  <text x="731" y="45" text-anchor="end" font-size="18" fill="#476582">教學案例</text>
+
+  <g fill="#e2efff" stroke="#b9cce3">
+    <rect x="30" y="84" width="228" height="44" rx="7"/>
+    <rect x="502" y="84" width="228" height="44" rx="7"/>
+  </g>
+  <g text-anchor="middle" font-size="21" font-weight="600" fill="#0066d6">
+    <text x="144" y="113">處理 A 回信的協調者</text>
+    <text x="616" y="113">T17 帳本</text>
+  </g>
+  <path d="M144 128 V370 M616 128 V370" fill="none" stroke="#b9cce3" stroke-width="2" stroke-dasharray="5 6"/>
+
+  <g text-anchor="middle" font-size="21" fill="#102743">
+    <text x="380" y="160">讀取結果：當前交辦是 M1，由 A 負責</text>
+    <text x="380" y="299" font-weight="600" fill="#0066d6">寫入「完成」，條件是當前交辦仍為 M1</text>
+    <text x="380" y="350">當前交辦是 M2，這次寫入未生效</text>
+  </g>
+  <g stroke="#0066d6" stroke-width="2" marker-end="url(#arrow)">
+    <path d="M616 174 H147"/>
+    <path d="M144 312 H613"/>
+    <path d="M616 362 H147"/>
+  </g>
+
+  <g stroke="#b9cce3">
+    <rect x="40" y="205" width="208" height="48" rx="7" fill="#fff"/>
+    <rect x="506" y="205" width="220" height="48" rx="7" fill="#e2efff"/>
+  </g>
+  <g text-anchor="middle" font-size="21" fill="#102743">
+    <text x="144" y="237">正在核對 A 的報告</text>
+    <text x="616" y="237">改派給 B，M2 生效</text>
+  </g>
+
+  <rect x="144" y="382" width="472" height="39" rx="7" fill="#fff" stroke="#b9cce3"/>
+  <text x="380" y="409" text-anchor="middle" font-size="20" fill="#102743">A 的報告留在 M1，T17 繼續由 B 負責</text>
+</svg>

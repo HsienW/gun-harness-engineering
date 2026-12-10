@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 438" role="img" aria-labelledby="title desc" lang="en" font-family="Segoe UI, Arial, sans-serif">
+  <title id="title">T17 changes hands after the read</title>
+  <desc id="desc">M1 is current when the coordinator reads T17. During review of A’s report, M2 assigns T17 to B. The write checks that M1 is still current as part of the status update. The condition fails, so T17 stays with B and A’s report stays with M1.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#0066d6"/>
+    </marker>
+  </defs>
+  <rect x="1" y="1" width="758" height="436" rx="7" fill="#f5f8fc" stroke="#b9cce3"/>
+  <text x="28" y="47" font-size="28" font-weight="600" fill="#102743">T17 changes hands after the read</text>
+  <path d="M28 65 H92" stroke="#0078fc" stroke-width="4"/>
+  <text x="731" y="45" text-anchor="end" font-size="18" fill="#476582">Worked example</text>
+
+  <g fill="#e2efff" stroke="#b9cce3">
+    <rect x="30" y="84" width="228" height="44" rx="7"/>
+    <rect x="502" y="84" width="228" height="44" rx="7"/>
+  </g>
+  <g text-anchor="middle" font-size="21" font-weight="600" fill="#0066d6">
+    <text x="144" y="113">Coordinator</text>
+    <text x="616" y="113">T17 ledger</text>
+  </g>
+  <path d="M144 128 V370 M616 128 V370" fill="none" stroke="#b9cce3" stroke-width="2" stroke-dasharray="5 6"/>
+
+  <g text-anchor="middle" font-size="21" fill="#102743">
+    <text x="380" y="160">Current assignment at read time: M1, held by A</text>
+    <text x="380" y="299" font-weight="600" fill="#0066d6">Mark complete only if M1 is still current</text>
+    <text x="380" y="350">M2 is current. No status change.</text>
+  </g>
+  <g stroke="#0066d6" stroke-width="2" marker-end="url(#arrow)">
+    <path d="M616 174 H147"/>
+    <path d="M144 312 H613"/>
+    <path d="M616 362 H147"/>
+  </g>
+
+  <g stroke="#b9cce3">
+    <rect x="40" y="205" width="208" height="48" rx="7" fill="#fff"/>
+    <rect x="506" y="205" width="220" height="48" rx="7" fill="#e2efff"/>
+  </g>
+  <g text-anchor="middle" font-size="21" fill="#102743">
+    <text x="144" y="237">Reviewing A’s report</text>
+    <text x="616" y="237">M2 takes effect for B</text>
+  </g>
+
+  <rect x="144" y="382" width="472" height="39" rx="7" fill="#fff" stroke="#b9cce3"/>
+  <text x="380" y="409" text-anchor="middle" font-size="20" fill="#102743">A’s report stays with M1. T17 stays with B.</text>
+</svg>
