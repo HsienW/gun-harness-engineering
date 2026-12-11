@@ -1,5 +1,7 @@
 # Multi-Agent Harness
 
+[English](./README.md) | [繁體中文](./README-zh-TW.md) | [简体中文](./README-zh-CN.md)
+
 協調者把修正與測試分給兩位 Worker。實作者交出版本 B，驗證者回信說「測試通過」。這時有兩份回報，協調者還要知道測試用的是哪一版，才能向使用者交付。平台 Harness 負責訂出這類協作規則，包括誰接手、誰可以更正要求，以及什麼證據足以結案。
 
 [Foundations 基礎篇](./foundations/README-zh-TW.md) 從一封交辦信寫到驗收，再討論如何分工與更正要求。追查信件何時送達、Worker 重啟後由誰接收，可讀 [Multi-Agent Runtime](../multi-agent-runtime/README-zh-TW.md)。
@@ -16,3 +18,5 @@
 ## 實作參照
 
 * [munder-difflin](https://github.com/HarnessMD/munder-difflin)
+
+[回到知識庫首頁](../README-zh-TW.md)

@@ -30,4 +30,4 @@ In this example, the handler can make closure conditional on T17 still pointing 
 
 **Still to test.** Using the same test task, have A’s reply arrive before reassignment in one run and after it in another. In a third run, reassign the task after the handler reads M1 but before it writes the result. For each run, compare the original message and reply IDs, check the final assignee and status on the task card, and see whether A’s work can still be retrieved. The conditional write is a design choice in this example. Munder Difflin’s actual behavior in these three sequences still needs testing.
 
-[Back to Multi-Agent Runtime (Traditional Chinese)](../README-zh-TW.md)
+[Back to Multi-Agent Runtime](../README.md)

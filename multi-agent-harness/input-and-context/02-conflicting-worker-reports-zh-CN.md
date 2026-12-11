@@ -29,4 +29,4 @@ A2 和 B2 都经过订单导入，值得重测的是 `12-1號` 这个用例。�
 
 如果实现者后来交付版本 C，这段笔记仍能作为版本 B 的对照。接手者可以沿用输入文件和测试步骤，单独记录版本 C 的结果，让协调者看清本次交付实际验证了哪些用例。[要求变了，哪些委派仍然有效？](../foundations/04-revising-delegated-work-zh-CN.md)
 
-[返回 Input and Context（繁体中文）](./README-zh-TW.md)
+[返回 Multi-Agent Harness](../README-zh-CN.md) · [返回 Input and Context（繁体中文）](./README-zh-TW.md)

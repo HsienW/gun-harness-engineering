@@ -31,4 +31,4 @@ If the delivery record names a different revision, C has still completed the che
 
 If C finds the source record for `build-17` but can’t identify the artifact that T42 loaded, C can report, “I confirmed that `build-17` used `9c41d2e`. I’m missing the artifact ID for T42.” A can record “Taiwan address case passed, revision tested unconfirmed” beside T42. The coordinator can ask B to look for the startup log. If the original record is gone, a later test on the requested revision gets its own run ID so the gap in T42’s record stays visible.
 
-[Back to Behavior and Capabilities (Traditional Chinese)](./README-zh-TW.md)
+[Back to Multi-Agent Harness](../README.md) · [Back to Behavior and Capabilities (Traditional Chinese)](./README-zh-TW.md)

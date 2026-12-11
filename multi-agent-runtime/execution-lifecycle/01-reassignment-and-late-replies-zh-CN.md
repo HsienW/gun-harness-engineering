@@ -30,4 +30,4 @@ Munder Difflin 的 Hive 协议用 `in_reply_to` 记录回复与原消息的关�
 
 **待实测**　在同一项测试 Task 上，分别让 A 的回复在改派前和改派后到达，再安排第三种时序，让改派发生在读取 M1 之后、写回之前。每次都核对原消息和回复的 ID、Task 卡最终的负责人和状态，并检查能否找回 A 的产物。上述写回条件是这个案例的设计选择，Munder Difflin 在这三种时序下的实际表现仍待验证。
 
-[返回 Multi-Agent Runtime（繁体中文）](../README-zh-TW.md)
+[返回 Multi-Agent Runtime](../README-zh-CN.md)

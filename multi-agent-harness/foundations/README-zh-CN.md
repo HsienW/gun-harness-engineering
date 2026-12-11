@@ -11,4 +11,4 @@
 
 消息与回复的关联方式参考 Munder Difflin 的固定版本。各篇中的任务分工、版本 B 与 C、改派和验收判断均为教学场景。[版本 96ae43e](https://github.com/HarnessMD/munder-difflin/commit/96ae43e3292447f68af6904afb353f6f5bdaa412) · [Hive 协作协议](https://github.com/HarnessMD/munder-difflin/blob/96ae43e3292447f68af6904afb353f6f5bdaa412/HIVE.md)
 
-[返回 Multi-Agent Harness（繁体中文）](../README-zh-TW.md)
+[返回 Multi-Agent Harness](../README-zh-CN.md)

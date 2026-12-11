@@ -10,4 +10,4 @@ Munder Difflin 的主进程通过伪终端（PTY）启动 Worker CLI。Hive 管�
 
 源代码、设计文档和修复记录都取自[同一版本 96ae43e](https://github.com/HarnessMD/munder-difflin/commit/96ae43e3292447f68af6904afb353f6f5bdaa412)。PTY 回调和 Session 登记可以查源代码，Stop hook 的预期行为来自 Hive 设计文档。各篇列出的场景仍待实测。
 
-[返回 Multi-Agent Runtime（繁体中文）](../README-zh-TW.md)
+[返回 Multi-Agent Runtime](../README-zh-CN.md)

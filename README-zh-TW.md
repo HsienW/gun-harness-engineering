@@ -86,7 +86,10 @@ gun-harness-engineering/
 │  ├─ action-governance/
 │  └─ interaction-and-feedback/
 └─ multi-agent-runtime/
-   └─ foundations/
+   ├─ foundations/
+   ├─ execution-lifecycle/
+   ├─ effects-and-recovery/
+   └─ events-and-operations/
 ~~~
 
 ### Agent Harness
@@ -116,6 +119,14 @@ gun-harness-engineering/
 | Model and Tool Execution | [傳送門](./agent-runtime/model-and-tool-execution/README-zh-TW.md) |
 | Effects and Recovery | [傳送門](./agent-runtime/effects-and-recovery/README-zh-TW.md) |
 | Events and Operations | [傳送門](./agent-runtime/events-and-operations/README-zh-TW.md) |
+
+### Multi-Agent Harness
+
+協調者如何分工、更正交辦，並判斷 Worker 交回的產物是否符合使用者要求？ [Multi-Agent Harness 總覽](./multi-agent-harness/README-zh-TW.md)
+
+### Multi-Agent Runtime
+
+Worker 重啟或任務改派後，沿著訊息追查誰接手、哪次寫入生效，以及驗收的是哪個版本。 [Multi-Agent Runtime 總覽](./multi-agent-runtime/README-zh-TW.md)
 
 ## 完整的 Harness 與 Runtime 交接流程
 

@@ -15,6 +15,7 @@
 This is a knowledge base about how AI agents are constrained, carried through execution, and recovered from failure in real products.
 
 - The content grew out of my hands-on work on [chat-gun](https://github.com/HsienW/chat-gun), together with my study of and reflection on [claude-code-best/claude-code](https://github.com/claude-code-best/claude-code).
+- The multi-agent platform examples draw on Munder Difflin. They follow the coordinator’s assignments through delivery to workers and acceptance of their results. [munder-difflin](https://github.com/HarnessMD/munder-difflin)
 - This repo does not survey Harness papers that take Agent Infra as their starting point. It focuses on two aspects of putting Harness into business use:
   - How product practice defines the responsibilities and capabilities of the Harness
   - Where the boundary between Harness and Runtime lies in business use, and which tasks each is responsible for
@@ -59,6 +60,11 @@ This repo starts from questions closer to how agents actually run:
 
 ## Knowledge Base Map
 
+| Perspective | Harness | Runtime |
+|---|---|---|
+| Business agents (Chat Gun for customer service, CCB for coding) | [Task scope, capabilities, and authorization](./agent-harness/README.md) | [Run execution, interruption, and recovery](./agent-runtime/README.md) |
+| Multi-agent platform (Munder Difflin) | [Delegation, intervention, and acceptance](./multi-agent-harness/README.md) | [Worker identity, message delivery, and recovery](./multi-agent-runtime/README.md) |
+
 ~~~text
 gun-harness-engineering/
 ├─ README.md
@@ -70,10 +76,21 @@ gun-harness-engineering/
 │  ├─ behavior-and-capabilities/
 │  ├─ action-governance/
 │  └─ interaction-and-feedback/
-└─ agent-runtime/
+├─ agent-runtime/
+│  ├─ foundations/
+│  ├─ execution-lifecycle/
+│  ├─ model-and-tool-execution/
+│  ├─ effects-and-recovery/
+│  └─ events-and-operations/
+├─ multi-agent-harness/
+│  ├─ foundations/
+│  ├─ input-and-context/
+│  ├─ behavior-and-capabilities/
+│  ├─ action-governance/
+│  └─ interaction-and-feedback/
+└─ multi-agent-runtime/
    ├─ foundations/
    ├─ execution-lifecycle/
-   ├─ model-and-tool-execution/
    ├─ effects-and-recovery/
    └─ events-and-operations/
 ~~~
@@ -105,6 +122,14 @@ gun-harness-engineering/
 | Model and Tool Execution | [Portal](./agent-runtime/model-and-tool-execution/README.md) |
 | Effects and Recovery | [Portal](./agent-runtime/effects-and-recovery/README.md) |
 | Events and Operations | [Portal](./agent-runtime/events-and-operations/README.md) |
+
+### Multi-Agent Harness
+
+How does a coordinator divide work, revise an assignment, and decide whether the workers have delivered what the user asked for? [Multi-Agent Harness overview](./multi-agent-harness/README.md)
+
+### Multi-Agent Runtime
+
+When a worker restarts or a task changes hands, trace the messages, check which writes took effect, and identify the revision that was verified. [Multi-Agent Runtime overview](./multi-agent-runtime/README.md)
 
 ## The Full Harness and Runtime Handoff Flow
 

@@ -6,4 +6,4 @@
 
 1. [同一个 Task 出现两封 `done` 回复，工作到底做了几次？](./01-tracing-completion-replies-zh-CN.md)　查清屏幕上的两条记录来自几封回信、每封信回复的是哪次指派，以及文件里的一条用例能证明什么。
 
-[返回 Multi-Agent Runtime（繁体中文）](../README-zh-TW.md)
+[返回 Multi-Agent Runtime](../README-zh-CN.md)

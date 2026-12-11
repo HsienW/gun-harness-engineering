@@ -6,4 +6,4 @@ When two workers handle the same task, the operator on the next shift may see th
 
 1. [Two `done` replies for one task. How many times did the work get done?](./01-tracing-completion-replies.md) Find out how many messages account for two entries on screen, which assignment each reply answers, and what a single test case in the file can establish.
 
-[Back to Multi-Agent Runtime (Traditional Chinese)](../README-zh-TW.md)
+[Back to Multi-Agent Runtime](../README.md)

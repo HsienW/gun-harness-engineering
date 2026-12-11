@@ -6,4 +6,4 @@
 
 1. [A 已经写入文件，却没回信，B 接手后能再写一次吗？](./01-retry-after-worker-handoff-zh-CN.md)　以一条地址测试用例为例，判断何时可以补写、何时可以沿用现有结果，以及何时需要请协调者核实情况。
 
-[返回 Multi-Agent Runtime（繁体中文）](../README-zh-TW.md)
+[返回 Multi-Agent Runtime](../README-zh-CN.md)

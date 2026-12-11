@@ -29,4 +29,4 @@ Suppose the verifier reports that the rerun created an order. C can add this ent
 
 If the implementer later delivers revision C, the note still documents what happened on revision B. The next worker can reuse the input files and test steps and record the results for C separately. The coordinator can then see which cases were tested on the revision being delivered. [Which assignments still apply when requirements change?](../foundations/04-revising-delegated-work.md)
 
-[Back to Input and Context (Traditional Chinese)](./README-zh-TW.md)
+[Back to Multi-Agent Harness](../README.md) · [Back to Input and Context (Traditional Chinese)](./README-zh-TW.md)
