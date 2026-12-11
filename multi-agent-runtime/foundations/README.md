@@ -10,4 +10,4 @@ The Munder Difflin main process starts each worker CLI in a pseudoterminal (PTY)
 
 The source code, design documents, and changelog all refer to the same revision. The source shows how PTY callbacks and session registration work. The Hive design describes the expected Stop hook behavior. The exercises in these articles still need to be run. [Revision 96ae43e](https://github.com/HarnessMD/munder-difflin/commit/96ae43e3292447f68af6904afb353f6f5bdaa412)
 
-[Back to Multi-Agent Runtime (Traditional Chinese)](../README-zh-TW.md)
+[Back to Multi-Agent Runtime](../README.md)
