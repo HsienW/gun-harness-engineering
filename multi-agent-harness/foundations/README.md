@@ -11,4 +11,4 @@ An assignment tells a worker which workspace to use and whom to reply to. It als
 
 The message and reply references come from a pinned Munder Difflin revision. The division of work, revisions B and C, reassignments, and acceptance decisions are teaching examples. [Revision 96ae43e](https://github.com/HarnessMD/munder-difflin/commit/96ae43e3292447f68af6904afb353f6f5bdaa412) · [Hive collaboration protocol](https://github.com/HarnessMD/munder-difflin/blob/96ae43e3292447f68af6904afb353f6f5bdaa412/HIVE.md)
 
-[Back to Multi-Agent Harness (Traditional Chinese)](../README-zh-TW.md)
+[Back to Multi-Agent Harness](../README.md)
