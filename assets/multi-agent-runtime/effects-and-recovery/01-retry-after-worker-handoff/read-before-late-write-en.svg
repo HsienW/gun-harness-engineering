@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 490" role="img" aria-labelledby="title desc" lang="en" font-family="Segoe UI, Microsoft JhengHei, sans-serif">
+  <title id="title">A’s write takes effect after B reads R1</title>
+  <desc id="desc">Read from top to bottom. B reads R1, which has no entry for “12-1號”. A’s pending write then creates R2 with one entry. An unconditional append adds a duplicate. If the write requires R1, the storage system rejects it and B can reread R2 to verify the existing entry.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#0066d6"/>
+    </marker>
+  </defs>
+  <rect x="1" y="1" width="798" height="488" rx="7" fill="#f5f8fc" stroke="#b9cce3"/>
+  <text x="28" y="46" font-size="28" font-weight="600" fill="#102743">A’s write takes effect after B reads R1</text>
+  <path d="M28 64 H92" stroke="#0078fc" stroke-width="4"/>
+  <text x="772" y="45" text-anchor="end" font-size="18" fill="#476582">Example</text>
+
+  <g fill="#e2efff" stroke="#b9cce3">
+    <rect x="28" y="84" width="152" height="42" rx="7"/>
+    <rect x="302" y="84" width="196" height="42" rx="7"/>
+    <rect x="620" y="84" width="152" height="42" rx="7"/>
+  </g>
+  <g text-anchor="middle" font-size="21" font-weight="600" fill="#0066d6">
+    <text x="104" y="112">Worker A</text>
+    <text x="400" y="112">Shared test file</text>
+    <text x="696" y="112">Worker B</text>
+  </g>
+  <path d="M104 126 V235 M400 126 V322 M696 126 V311" fill="none" stroke="#b9cce3" stroke-width="2" stroke-dasharray="5 6"/>
+  <g text-anchor="middle" font-size="20" fill="#102743">
+    <text x="548" y="160">R1 has 0 entries for “12-1號”</text>
+    <text x="252" y="214">Pending write takes effect</text>
+    <text x="548" y="295">Try to append based on R1</text>
+  </g>
+  <g fill="none" stroke="#0066d6" stroke-width="2" marker-end="url(#arrow)">
+    <path d="M400 174 H693"/>
+    <path d="M104 228 H397"/>
+    <path d="M696 309 H403"/>
+  </g>
+  <rect x="266" y="238" width="268" height="36" rx="7" fill="#e2efff" stroke="#b9cce3"/>
+  <text x="400" y="263" text-anchor="middle" font-size="20" font-weight="600" fill="#102743">R2 has 1 matching entry</text>
+
+  <g fill="none" stroke="#0066d6" stroke-width="2">
+    <path d="M400 312 V336"/>
+    <path d="M400 336 H206 V353" marker-end="url(#arrow)"/>
+    <path d="M400 336 H594 V353" marker-end="url(#arrow)"/>
+  </g>
+  <g stroke="#b9cce3">
+    <rect x="28" y="356" width="356" height="106" rx="7" fill="#fff"/>
+    <rect x="416" y="356" width="356" height="106" rx="7" fill="#e2efff"/>
+  </g>
+  <g text-anchor="middle" fill="#102743">
+    <text x="206" y="391" font-size="21" font-weight="600">Append unconditionally</text>
+    <text x="206" y="430" font-size="20">Duplicate added: 2 entries</text>
+    <text x="594" y="391" font-size="21" font-weight="600">Append only if still at R1</text>
+    <text x="594" y="421" font-size="19">Version changed. Write rejected.</text>
+    <text x="594" y="446" font-size="19">B rereads R2 and verifies the entry.</text>
+  </g>
+</svg>
