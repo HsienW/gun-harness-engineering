@@ -12,6 +12,10 @@ Worker 重啟後仍出現在同一個終端視窗，舊程序的退出事件卻�
 
 [副作用與恢復](./effects-and-recovery/README-zh-TW.md) 從兩位 Worker 接手同一份共享測試檔談起。原交辦缺少回信時，接手者怎麼查出前一次寫入的結果，再決定是否補做？
 
+## Events and Operations 事件與維運
+
+[事件與維運](./events-and-operations/README-zh-TW.md) 從 T17 的兩封 `done` 回信追查交辦與交付版本，說明值班時如何核對回信數、實際寫入次數與交付筆數。
+
 ## 實作參照
 
 * [munder-difflin](https://github.com/HarnessMD/munder-difflin)
