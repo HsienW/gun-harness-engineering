@@ -15,6 +15,7 @@
 这是一套讨论 AI Agent 在真实产品中受到约束、完成执行、故障恢复的知识库
 
 - 这些内容起源自个人对于 [chat-gun](https://github.com/HsienW/chat-gun) 的实战加上对 [claude-code-best/claude-code](https://github.com/claude-code-best/claude-code) 的研究与思考。
+- 多 Agent 管理平台的案例来自 Munder Difflin，讨论协调者如何指派任务、Worker 如何收件，以及平台凭哪些证据验收。[munder-difflin](https://github.com/HarnessMD/munder-difflin)
 - 本库不讨论各种以 Agent Infra 为出发点的 Harness 论文，而是聚焦 Harness 在业务落地中的两个核心问题
   - 从产品实践视角如何定位 Harness 的责任与能力
   - 业务落地时 Harness 跟 Runtime 的边界，以及各自负责什么任务
@@ -59,6 +60,11 @@ Agent 架构常被写成一张组件清单：Prompt、Memory、Tool、Workflow�
 
 ## 知识库地图
 
+| 观察视角 | Harness | Runtime |
+|---|---|---|
+| 业务 Agent（Chat Gun 用于客服，CCB 用于编程） | [任务范围、能力与授权](./agent-harness/README-zh-CN.md) | [一次 Run 的执行、中断与恢复](./agent-runtime/README-zh-CN.md) |
+| 多 Agent 管理平台（Munder Difflin） | [跨 Worker 的指派、介入与验收](./multi-agent-harness/README-zh-CN.md) | [Worker 身份、消息投递与任务恢复](./multi-agent-runtime/README-zh-CN.md) |
+
 ~~~text
 gun-harness-engineering/
 ├─ README.md
@@ -70,10 +76,21 @@ gun-harness-engineering/
 │  ├─ behavior-and-capabilities/
 │  ├─ action-governance/
 │  └─ interaction-and-feedback/
-└─ agent-runtime/
+├─ agent-runtime/
+│  ├─ foundations/
+│  ├─ execution-lifecycle/
+│  ├─ model-and-tool-execution/
+│  ├─ effects-and-recovery/
+│  └─ events-and-operations/
+├─ multi-agent-harness/
+│  ├─ foundations/
+│  ├─ input-and-context/
+│  ├─ behavior-and-capabilities/
+│  ├─ action-governance/
+│  └─ interaction-and-feedback/
+└─ multi-agent-runtime/
    ├─ foundations/
    ├─ execution-lifecycle/
-   ├─ model-and-tool-execution/
    ├─ effects-and-recovery/
    └─ events-and-operations/
 ~~~
@@ -105,6 +122,14 @@ gun-harness-engineering/
 | Model and Tool Execution | [传送门](./agent-runtime/model-and-tool-execution/README-zh-CN.md) |
 | Effects and Recovery | [传送门](./agent-runtime/effects-and-recovery/README-zh-CN.md) |
 | Events and Operations | [传送门](./agent-runtime/events-and-operations/README-zh-CN.md) |
+
+### Multi-Agent Harness
+
+协调者如何分工、调整指派，并判断 Worker 交回的产物是否符合用户要求？ [Multi-Agent Harness 总览](./multi-agent-harness/README-zh-CN.md)
+
+### Multi-Agent Runtime
+
+Worker 重启或任务改派后，沿着消息追查谁接手、哪次写入生效，以及验收的是哪个版本。 [Multi-Agent Runtime 总览](./multi-agent-runtime/README-zh-CN.md)
 
 ## 完整的 Harness 与 Runtime 交接流程
 
