@@ -31,4 +31,4 @@ A 把回信中的 T42 和用例名称与 B 的摘要核对后，就可以写下�
 
 如果 C 找到了 `build-17` 的源码版本记录，却查不到 T42 加载了哪份产物，C 可以回复“已查到 `build-17` 使用的是 `9c41d2e`，还缺 T42 的产物编号”。A 此时只能在 T42 旁记下“台湾地址用例通过，实测版本待确认”。协调者可以请 B 再找找当次启动日志。如果旧记录已无法找回，后续在指定版本上补测时应另记新的测试编号，让接手的人看得出 T42 当时缺了哪项证据。
 
-[返回 Behavior and Capabilities（繁体中文）](./README-zh-TW.md)
+[返回 Multi-Agent Harness](../README-zh-CN.md) · [返回 Behavior and Capabilities（繁体中文）](./README-zh-TW.md)
