@@ -7,4 +7,4 @@
 1. [任务从 A 改派给 B，原来的批准还有效吗？](./01-approval-after-reassignment-zh-CN.md)　换人接手前，核对批准涵盖的执行者、目标和操作，再确认前一位 Worker 是否已经写入。
 2. [两位 Worker 都获准修改同一份文件，谁先动手？](./02-concurrent-writes-and-integration-zh-CN.md)　两人从同一版本开始修改，检查谁能更新共享分支，以及哪份测试记录可以用于验收集成结果。
 
-[返回 Multi-Agent Harness（繁体中文）](../README-zh-TW.md)
+[返回 Multi-Agent Harness](../README-zh-CN.md)
