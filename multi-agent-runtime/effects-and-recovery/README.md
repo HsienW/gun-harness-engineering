@@ -6,4 +6,4 @@ When a coordinator reassigns a task, the worker taking over may find that the pr
 
 1. [A wrote to the file but never replied. Can B retry after taking over?](./01-retry-after-worker-handoff.md) Follow one address test case to decide when to append it, when to use the existing result, and when to ask the coordinator to resolve a discrepancy.
 
-[Back to Multi-Agent Runtime (Traditional Chinese)](../README-zh-TW.md)
+[Back to Multi-Agent Runtime](../README.md)
