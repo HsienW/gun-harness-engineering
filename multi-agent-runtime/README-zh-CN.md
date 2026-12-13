@@ -10,6 +10,10 @@ Worker 重启后仍在同一个终端窗口中，旧进程的退出事件却可�
 
 [Task 已改派给 B，A 的完成报告还算数吗？](./execution-lifecycle/01-reassignment-and-late-replies-zh-CN.md) 沿着迟到的回复找回原指派，核对报告适用的版本，再判断能否据此关闭当前任务。
 
+## Model and Tool Execution 模型与工具执行
+
+[模型与工具执行](./model-and-tool-execution/README-zh-CN.md) 从 Worker 的“测试通过”回信追查 CLI 实际执行的命令，核对测试工具选中了哪些用例、测的是哪个版本。
+
 ## Effects and Recovery 副作用与恢复
 
 [副作用与恢复](./effects-and-recovery/README-zh-CN.md) 从两位 Worker 接手同一份共享测试文件谈起。前一位 Worker 没有回复时，接手者如何核实写入结果，再决定是否补写？
