@@ -10,6 +10,10 @@ A worker restarts in the same terminal window just as the old process reports it
 
 [The task has gone to B. Does A’s completion report still count?](./execution-lifecycle/01-reassignment-and-late-replies.md) Trace a late reply to its assignment, check which revision the report covers, and determine whether it can support closing the current task.
 
+## Model and Tool Execution
+
+[Model and Tool Execution](./model-and-tool-execution/README.md) traces a worker’s “test passed” reply to the command the CLI ran. Check which cases the test runner selected and which revision it tested.
+
 ## Effects and Recovery
 
 [Effects and Recovery](./effects-and-recovery/README.md) follows two workers editing a shared test file. If the first worker never replies, what can the next worker check before repeating the write?

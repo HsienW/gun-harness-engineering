@@ -91,6 +91,7 @@ gun-harness-engineering/
 └─ multi-agent-runtime/
    ├─ foundations/
    ├─ execution-lifecycle/
+   ├─ model-and-tool-execution/
    ├─ effects-and-recovery/
    └─ events-and-operations/
 ~~~
