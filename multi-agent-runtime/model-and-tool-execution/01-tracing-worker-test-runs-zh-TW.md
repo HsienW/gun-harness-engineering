@@ -1,5 +1,7 @@
 # B 回報「測試通過」，平台看得到哪一次工具執行？
 
+[English](./01-tracing-worker-test-runs.md) | [繁體中文](./01-tracing-worker-test-runs-zh-TW.md) | [简体中文](./01-tracing-worker-test-runs-zh-CN.md)
+
 T17 的交班紀錄裡有一句「B 的 R2 測試紀錄顯示通過」。回頭打開 Worker B 寄來的 M4，信裡寫著「沿用 R2。『12-1號』只有一筆，測試通過。」沿著 `in_reply_to` 可以找到交辦信 M2。接下來，值班者要從哪裡看出 B 確實拿「12-1號」測過 R2 的地址驗證函式？[T17 的兩封回信與交班紀錄](../events-and-operations/01-tracing-completion-replies-zh-TW.md)
 
 ## 從 M4 往 CLI 裡查
