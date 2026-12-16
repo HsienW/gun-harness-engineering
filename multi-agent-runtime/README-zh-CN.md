@@ -12,7 +12,7 @@ Worker 重启后仍在同一个终端窗口中，旧进程的退出事件却可�
 
 ## Model and Tool Execution 模型与工具执行
 
-[模型与工具执行](./model-and-tool-execution/README-zh-CN.md) 从 Worker 的“测试通过”回信追查 CLI 实际执行的命令，核对测试工具选中了哪些用例、测的是哪个版本。
+[模型与工具执行](./model-and-tool-execution/README-zh-CN.md) 从 Worker 的回信追查 CLI 实际执行的命令，核对测试用例和受测版本，再看两位 Worker 共用测试环境时，谁决定执行顺序。
 
 ## Effects and Recovery 副作用与恢复
 

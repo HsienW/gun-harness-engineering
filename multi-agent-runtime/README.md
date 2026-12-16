@@ -12,7 +12,7 @@ A worker restarts in the same terminal window just as the old process reports it
 
 ## Model and Tool Execution
 
-[Model and Tool Execution](./model-and-tool-execution/README.md) traces a worker’s “test passed” reply to the command the CLI ran. Check which cases the test runner selected and which revision it tested.
+[Model and Tool Execution](./model-and-tool-execution/README.md) traces a worker’s reply back to the command the CLI ran. Check which test cases ran and which revision they covered, then see who decides which worker goes first when two workers share a test environment.
 
 ## Effects and Recovery
 
