@@ -8,7 +8,7 @@ Worker 重啟後仍出現在同一個終端視窗，舊程序的退出事件卻�
 
 ## Execution Lifecycle 執行生命週期
 
-[Task 已改派給 B，A 的完成回報還算數嗎？](./execution-lifecycle/01-reassignment-and-late-replies-zh-TW.md)　沿著原交辦找回晚到的完成回信，核對報告適用的版本，以及哪一次交辦可以更新 Task 狀態。
+[執行生命週期](./execution-lifecycle/README-zh-TW.md) 從改派與停止後才收到的回信，追查哪一次交辦仍有效、執行中的測試如何結束，以及能否繼續派工。
 
 ## Model and Tool Execution 模型與工具執行
 
