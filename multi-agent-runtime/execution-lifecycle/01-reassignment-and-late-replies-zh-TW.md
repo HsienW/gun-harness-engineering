@@ -30,4 +30,4 @@ Munder Difflin 的 Hive 設計用 `in_reply_to` 記錄回覆關聯，`done` 可�
 
 **待實測**　在同一筆測試 Task 上，分別讓 A 的回信早於和晚於改派抵達，再安排一次「讀取 M1 後、寫回前改派」的交錯。逐次比對原信與回信 ID、Task 卡最後的負責人與狀態，以及 A 的產物能否找回。上述寫回條件是案例的設計選擇，Munder Difflin 在這三種時序下的實際結果仍待驗證。
 
-[回到 Multi-Agent Runtime](../README-zh-TW.md)
+[回到執行生命週期](./README-zh-TW.md)

@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 526" role="img" aria-labelledby="title desc" lang="zh-TW" font-family="Microsoft JhengHei, Noto Sans TC, sans-serif">
+  <title id="title">停止要求已登記，E2 仍在執行</title>
+  <desc id="desc">時間由上往下。T1，Worker B 的 CLI 啟動測試 E2。T2，主程序收到 control:halt，為 B 設定 halted。T3，主程序已回傳登記結果，HookServer 處理 Status 時略過停止判斷，E2 仍在執行。T4，E2 正常完成並回傳結果。T5，下一個適用的 hook 才收到 continue: false。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#0066d6"/>
+    </marker>
+  </defs>
+  <rect x="1" y="1" width="938" height="524" rx="7" fill="#f5f8fc" stroke="#b9cce3"/>
+  <text x="28" y="47" font-size="28" font-weight="600" fill="#102743">停止要求已登記，E2 仍在執行</text>
+  <path d="M28 65 H92" stroke="#0078fc" stroke-width="4"/>
+  <text x="911" y="45" text-anchor="end" font-size="18" fill="#476582">教學案例</text>
+
+  <g fill="#e2efff" stroke="#b9cce3">
+    <rect x="84" y="84" width="228" height="44" rx="7"/>
+    <rect x="348" y="84" width="292" height="44" rx="7"/>
+    <rect x="686" y="84" width="222" height="44" rx="7"/>
+  </g>
+  <g text-anchor="middle" font-size="21" fill="#0066d6" font-weight="600">
+    <text x="198" y="113">主程序</text>
+    <text x="494" y="113">B 的 CLI／HookServer</text>
+    <text x="797" y="113">測試工具</text>
+  </g>
+
+  <rect x="22" y="201" width="896" height="225" rx="7" fill="#e2efff"/>
+  <path d="M198 128 V348 M494 128 V452 M797 128 V177" fill="none" stroke="#adc4df" stroke-width="2" stroke-dasharray="5 6"/>
+  <g text-anchor="middle" font-size="18" fill="#476582" font-weight="600">
+    <text x="49" y="180">T1</text>
+    <text x="49" y="252">T2</text>
+    <text x="49" y="334">T3</text>
+    <text x="49" y="403">T4</text>
+    <text x="49" y="481">T5</text>
+  </g>
+
+  <g fill="#102743" text-anchor="middle" font-size="20">
+    <text x="645" y="164">啟動測試 E2</text>
+    <text x="645" y="386">E2 正常完成，回傳結果</text>
+  </g>
+  <g fill="none" stroke="#0066d6" stroke-width="2" marker-end="url(#arrow)">
+    <path d="M494 176 H789"/>
+    <path d="M790 398 H497"/>
+  </g>
+  <path d="M797 176 V398" fill="none" stroke="#0078fc" stroke-width="4"/>
+  <g fill="#0066d6">
+    <circle cx="797" cy="176" r="6"/>
+    <circle cx="797" cy="398" r="6"/>
+  </g>
+
+  <g fill="#fff" stroke="#b9cce3">
+    <rect x="84" y="214" width="228" height="64" rx="7"/>
+    <rect x="84" y="304" width="228" height="46" rx="7"/>
+    <rect x="373" y="295" width="242" height="64" rx="7"/>
+    <rect x="701" y="264" width="192" height="46" rx="7" stroke="#0078fc"/>
+    <rect x="278" y="452" width="432" height="46" rx="7"/>
+  </g>
+  <g text-anchor="middle" font-size="20" fill="#102743">
+    <text x="198" y="239">收到 control:halt</text>
+    <text x="198" y="265">將 B 的 halted 設為真</text>
+    <text x="198" y="334">回覆「已登記」</text>
+    <text x="494" y="320">處理 Status</text>
+    <text x="494" y="346">略過停止判斷</text>
+    <text x="797" y="294" fill="#0066d6" font-weight="600">E2 持續執行</text>
+    <text x="494" y="482">下一個適用的 hook 才回傳 <tspan fill="#0066d6" font-weight="600">continue: false</tspan></text>
+  </g>
+</svg>
