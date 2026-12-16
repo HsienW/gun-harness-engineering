@@ -8,7 +8,7 @@ A worker restarts in the same terminal window just as the old process reports it
 
 ## Execution Lifecycle
 
-[The task has gone to B. Does A’s completion report still count?](./execution-lifecycle/01-reassignment-and-late-replies.md) Trace a late reply to its assignment, check which revision the report covers, and determine whether it can support closing the current task.
+[Execution Lifecycle](./execution-lifecycle/README.md) follows replies that arrive after a reassignment or a stop request. Check which assignment is still current, how the test ended, and whether the coordinator can dispatch more work.
 
 ## Model and Tool Execution
 
