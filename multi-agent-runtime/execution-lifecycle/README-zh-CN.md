@@ -1,0 +1,10 @@
+# Multi-Agent Runtime 的执行生命周期
+
+[English](./README.md) | [繁體中文](./README-zh-TW.md) | [简体中文](./README-zh-CN.md)
+
+协调者把工作改派给 B，A 的完成报告才到。稍后协调者又请 B 停下来，B 却报告测试通过。值班人员要更新 Task，得先查清每封回信对应哪次指派，再核实当时正在执行的工作是怎么结束的。
+
+1. [Task 已改派给 B，A 的完成报告还算数吗？](./01-reassignment-and-late-replies-zh-CN.md)　沿着回信查到 A 的原指派，核对报告适用的版本，以及写入结案状态时谁还在负责这项 Task。
+2. [协调者要求停止，Worker 真的停了吗？](./02-worker-cancellation-zh-CN.md)　协调者要求 B 停止后，查看 CLI 和测试工具的记录。测试中途停止了，还是跑完后 B 才回信？到了交班时仍查不到结果，该怎么记？
+
+[返回 Multi-Agent Runtime](../README-zh-CN.md)
