@@ -8,11 +8,11 @@ Worker 重启后仍在同一个终端窗口中，旧进程的退出事件却可�
 
 ## Execution Lifecycle 执行生命周期
 
-[Task 已改派给 B，A 的完成报告还算数吗？](./execution-lifecycle/01-reassignment-and-late-replies-zh-CN.md) 沿着迟到的回复找回原指派，核对报告适用的版本，再判断能否据此关闭当前任务。
+[执行生命周期](./execution-lifecycle/README-zh-CN.md) 从改派或发出停止请求后才收到的回信入手，查清哪次指派仍然有效、正在运行的测试如何结束，以及能否继续派工。
 
 ## Model and Tool Execution 模型与工具执行
 
-[模型与工具执行](./model-and-tool-execution/README-zh-CN.md) 从 Worker 的“测试通过”回信追查 CLI 实际执行的命令，核对测试工具选中了哪些用例、测的是哪个版本。
+[模型与工具执行](./model-and-tool-execution/README-zh-CN.md) 从 Worker 的回信追查 CLI 实际执行的命令，核对测试用例和受测版本，再看两位 Worker 共用测试环境时，谁决定执行顺序。
 
 ## Effects and Recovery 副作用与恢复
 

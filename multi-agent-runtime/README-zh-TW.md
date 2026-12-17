@@ -12,7 +12,7 @@ Worker 重啟後仍出現在同一個終端視窗，舊程序的退出事件卻�
 
 ## Model and Tool Execution 模型與工具執行
 
-[模型與工具執行](./model-and-tool-execution/README-zh-TW.md) 從 Worker 的「測試通過」回信追到 CLI 實際執行的命令，核對測試選中了哪些案例、跑的是哪一版。
+[模型與工具執行](./model-and-tool-execution/README-zh-TW.md) 從 Worker 的回信追到 CLI 實際執行的命令，核對測試案例與版本，再看兩位 Worker 共用測試環境時，誰決定執行順序。
 
 ## Effects and Recovery 副作用與恢復
 

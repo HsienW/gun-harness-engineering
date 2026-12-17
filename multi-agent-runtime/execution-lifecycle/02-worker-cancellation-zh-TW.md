@@ -1,5 +1,7 @@
 # 協調者要求停止，Worker 真的停了嗎？
 
+[English](./02-worker-cancellation.md) | [繁體中文](./02-worker-cancellation-zh-TW.md) | [简体中文](./02-worker-cancellation-zh-CN.md)
+
 操作人員說「先停」時，A 剛寫完地址驗證函式，B 正在測試，C 還沒收到整理報告的交辦。協調者暫停了這筆 Task 的新派工，也請 B 停下來。幾秒後，協調者收到 B 的 `done` 回信，信裡說「12-1號」測試通過。值班者該把這次測試記成完成，還是中止？
 
 在〈[使用者說「先停」，平台能承諾停到哪裡？](../../multi-agent-harness/interaction-and-feedback/01-stop-across-workers-zh-TW.md)〉裡，協調者先告訴使用者「已要求停止，等待確認」。要更新這句話，得逐一查清楚停止要求送出時，哪些工作還在進行。

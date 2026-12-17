@@ -8,11 +8,11 @@ A worker restarts in the same terminal window just as the old process reports it
 
 ## Execution Lifecycle
 
-[The task has gone to B. Does A’s completion report still count?](./execution-lifecycle/01-reassignment-and-late-replies.md) Trace a late reply to its assignment, check which revision the report covers, and determine whether it can support closing the current task.
+[Execution Lifecycle](./execution-lifecycle/README.md) follows replies that arrive after a reassignment or a stop request. Check which assignment is still current, how the test ended, and whether the coordinator can dispatch more work.
 
 ## Model and Tool Execution
 
-[Model and Tool Execution](./model-and-tool-execution/README.md) traces a worker’s “test passed” reply to the command the CLI ran. Check which cases the test runner selected and which revision it tested.
+[Model and Tool Execution](./model-and-tool-execution/README.md) traces a worker’s reply back to the command the CLI ran. Check which test cases ran and which revision they covered, then see who decides which worker goes first when two workers share a test environment.
 
 ## Effects and Recovery
 
