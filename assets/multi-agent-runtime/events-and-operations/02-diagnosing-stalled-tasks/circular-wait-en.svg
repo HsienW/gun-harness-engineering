@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 366" role="img" aria-labelledby="title desc" lang="en" font-family="Segoe UI, Microsoft JhengHei, sans-serif">
+  <title id="title">B needs C’s result. C needs B to release the environment.</title>
+  <desc id="desc">The coordinator told B to clear the test orders only after both suites pass. B’s run E2 has passed, but B is waiting for C’s result before approving cleanup. C’s run E4 is first in line and cannot start until E2 releases the shared environment.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#0066d6"/>
+    </marker>
+  </defs>
+  <rect x="1" y="1" width="958" height="364" rx="7" fill="#f5f8fc" stroke="#b9cce3"/>
+  <text x="28" y="47" font-size="28" font-weight="600" fill="#102743">B needs C’s result. C needs B to release the environment.</text>
+  <path d="M28 65 H92" stroke="#0078fc" stroke-width="4"/>
+  <text x="932" y="45" text-anchor="end" font-size="18" fill="#476582">Example</text>
+
+  <rect x="28" y="86" width="904" height="54" rx="7" fill="#e2efff" stroke="#b9cce3"/>
+  <path d="M222 98 V128" stroke="#adc4df" stroke-width="2"/>
+  <g font-size="21" font-weight="600">
+    <text x="125" y="120" text-anchor="middle" fill="#0066d6">Coordinator</text>
+    <text x="252" y="120" fill="#102743">“Clear the test orders only after both suites pass.”</text>
+  </g>
+
+  <g fill="#fff" stroke="#b9cce3">
+    <rect x="28" y="168" width="250" height="170" rx="7"/>
+    <rect x="682" y="168" width="250" height="170" rx="7"/>
+  </g>
+  <path d="M28 222 H278 M682 222 H932" stroke="#cfdded"/>
+  <g text-anchor="middle" font-size="22" fill="#0066d6" font-weight="600">
+    <text x="153" y="203">Worker B · E2</text>
+    <text x="807" y="203">Worker C · E4</text>
+  </g>
+  <g text-anchor="middle" font-size="19" fill="#102743">
+    <text x="153" y="255">“12-1號” passed</text>
+    <text x="153" y="289" font-weight="600">Holds the environment</text>
+    <text x="153" y="318" font-size="18" fill="#476582">Cleanup on hold</text>
+    <text x="807" y="255">First in the queue</text>
+    <text x="807" y="289" font-weight="600">Waiting for access</text>
+    <text x="807" y="318" font-size="18" fill="#476582">Test has not started</text>
+  </g>
+
+  <g fill="none" stroke="#0066d6" stroke-width="3" marker-end="url(#arrow)">
+    <path d="M278 234 C353 202 607 202 679 234"/>
+    <path d="M682 272 C607 304 353 304 281 272"/>
+  </g>
+  <g fill="#0066d6">
+    <circle cx="278" cy="234" r="4"/>
+    <circle cx="682" cy="272" r="4"/>
+  </g>
+  <g text-anchor="middle" font-size="19" fill="#102743">
+    <text x="480" y="193">B waits for C to report a pass</text>
+    <text x="480" y="328">C waits for B to finish cleanup</text>
+    <text x="480" y="261" font-size="23" font-weight="600" fill="#0066d6">Circular wait</text>
+  </g>
+</svg>
