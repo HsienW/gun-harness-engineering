@@ -16,11 +16,11 @@ A worker restarts in the same terminal window just as the old process reports it
 
 ## Effects and Recovery
 
-[Effects and Recovery](./effects-and-recovery/README.md) follows two workers editing a shared test file. If the first worker never replies, what can the next worker check before repeating the write?
+[Effects and Recovery](./effects-and-recovery/README.md) covers a shared file after reassignment and remote tests that keep running after the platform restarts. Which results can the coordinator reuse, which jobs should it wait for, and which cases need another run?
 
 ## Events and Operations
 
-[Events and Operations](./events-and-operations/README.md) traces two `done` replies for T17 back to their assignments and the delivered revision. See what the operator can establish about the number of replies, successful writes, and cases in the file.
+[Events and Operations](./events-and-operations/README.md) follows two `done` replies for T17 to investigate how many writes succeeded and how many cases the workers delivered. It then shows how the operator uses assignment messages and the test queue to locate a stall while all three workers are still running.
 
 ## Reference implementation
 

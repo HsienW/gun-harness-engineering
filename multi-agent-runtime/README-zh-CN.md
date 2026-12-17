@@ -16,11 +16,11 @@ Worker 重启后仍在同一个终端窗口中，旧进程的退出事件却可�
 
 ## Effects and Recovery 副作用与恢复
 
-[副作用与恢复](./effects-and-recovery/README-zh-CN.md) 从两位 Worker 接手同一份共享测试文件谈起。前一位 Worker 没有回复时，接手者如何核实写入结果，再决定是否补写？
+[副作用与恢复](./effects-and-recovery/README-zh-CN.md) 从改派后的共享文件讲到平台重启后仍在运行的远程测试，核实哪些成果可以沿用、哪些作业还要等，以及哪些用例需要重跑。
 
 ## Events and Operations 事件与运维
 
-[事件与运维](./events-and-operations/README-zh-CN.md) 从 T17 的两封 `done` 回复追查指派与交付版本，说明值班人员如何核对回复数、实际写入次数和交付用例数。
+[事件与运维](./events-and-operations/README-zh-CN.md) 从 T17 的两封 `done` 回复追查实际写入次数和交付用例数，再看三位 Worker 都还在运行时，值班人员如何从指派消息和测试队列查出工作卡在哪一步。
 
 ## 实现参考
 
