@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 474" role="img" aria-labelledby="title desc" lang="zh-TW" font-family="Microsoft JhengHei, Noto Sans TC, sans-serif">
+  <title id="title">平台重啟後，三位 Worker 從哪裡繼續？</title>
+  <desc id="desc">時間由左往右。協調者崩潰時，A 已交付 R2，B 的 E2 測試通過但尚未回信，C 的 E4 在遠端繼續執行。重啟後，協調者暫停重派，核對後沿用 R2、補登 E2 的結果，並追蹤仍在執行的 E4。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#0066d6"/>
+    </marker>
+  </defs>
+  <rect x="1" y="1" width="958" height="472" rx="7" fill="#f5f8fc" stroke="#b9cce3"/>
+  <text x="28" y="46" font-size="28" font-weight="600" fill="#102743">平台重啟後，三位 Worker 從哪裡繼續？</text>
+  <path d="M28 64 H92" stroke="#0078fc" stroke-width="4"/>
+  <text x="932" y="45" text-anchor="end" font-size="18" fill="#476582">教學案例</text>
+
+  <rect x="28" y="84" width="904" height="362" rx="7" fill="#fff" stroke="#b9cce3"/>
+  <rect x="406" y="85" width="246" height="360" fill="#e2efff"/>
+  <path d="M406 84 V446 M652 84 V446" stroke="#82afe1" stroke-width="2" stroke-dasharray="5 6"/>
+  <path d="M28 134 H932 M28 212 H932 M28 290 H932 M28 368 H932" stroke="#cfdded"/>
+  <g text-anchor="middle" font-size="20" font-weight="600" fill="#476582">
+    <text x="100" y="116">時間 →</text>
+    <text x="288" y="116">崩潰前</text>
+    <text x="529" y="116" fill="#0066d6">平台中斷期間</text>
+    <text x="792" y="116">重啟後</text>
+  </g>
+
+  <g fill="#e2efff" stroke="#b9cce3">
+    <rect x="42" y="152" width="116" height="42" rx="7"/>
+    <rect x="42" y="230" width="116" height="42" rx="7"/>
+    <rect x="42" y="308" width="116" height="42" rx="7"/>
+    <rect x="42" y="386" width="116" height="42" rx="7"/>
+  </g>
+  <g text-anchor="middle" font-size="20" font-weight="600" fill="#0066d6">
+    <text x="100" y="180">協調者</text>
+    <text x="100" y="258">Worker A</text>
+    <text x="100" y="336">Worker B</text>
+    <text x="100" y="414">Worker C</text>
+  </g>
+  <g text-anchor="middle" font-size="20" fill="#102743">
+    <text x="288" y="171">派發工作</text>
+    <text x="529" y="171">程序中斷</text>
+    <text x="792" y="171">暫停重派，回查紀錄</text>
+
+    <text x="288" y="249">交付 R2</text>
+    <text x="529" y="249">建置產物仍在</text>
+    <text x="792" y="249">核對版本後沿用 R2</text>
+
+    <text x="288" y="327">E2 測試通過</text>
+    <text x="529" y="327">報告已存，尚未回信</text>
+    <text x="792" y="327">核對報告，補登 E2 結果</text>
+
+    <text x="288" y="405">啟動 E4</text>
+    <text x="529" y="405" fill="#0066d6" font-weight="600">E4 在遠端持續執行</text>
+    <text x="792" y="405">追蹤 E4，暫不重派</text>
+  </g>
+  <g fill="none" stroke="#89aaca" stroke-width="2">
+    <path d="M195 189 H406 M652 189 H905"/>
+    <path d="M195 267 H905 M195 345 H905" stroke-dasharray="5 5"/>
+  </g>
+  <g fill="#fff" stroke="#688fb8" stroke-width="2">
+    <circle cx="406" cy="189" r="5"/>
+    <circle cx="652" cy="189" r="5"/>
+    <circle cx="288" cy="267" r="5"/>
+    <circle cx="792" cy="267" r="5"/>
+    <circle cx="288" cy="345" r="5"/>
+    <circle cx="792" cy="345" r="5"/>
+  </g>
+  <path d="M195 423 H905" stroke="#0066d6" stroke-width="4" marker-end="url(#arrow)"/>
+  <circle cx="195" cy="423" r="6" fill="#0066d6"/>
+</svg>
