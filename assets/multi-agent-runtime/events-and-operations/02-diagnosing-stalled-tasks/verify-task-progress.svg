@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 620" role="img" aria-labelledby="title desc" lang="zh-TW" font-family="Microsoft JhengHei, Noto Sans TC, sans-serif">
+  <title id="title">更正交辦後，怎麼確認 E4 已經開跑？</title>
+  <desc id="desc">時間由上往下。協調者告知 B 保存報告後即可清理。B 回覆收到時，E2 仍持有環境，E4 還在排隊。B 保存報告並同意清理後，測試服務完成清理，釋放 E2 的使用權，再把環境交給 E4。C 確認載入 R2，送出缺少門牌的地址。服務是否因缺少門牌而拒絕，仍待驗收。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#0066d6"/>
+    </marker>
+  </defs>
+  <rect x="1" y="1" width="958" height="618" rx="7" fill="#f5f8fc" stroke="#b9cce3"/>
+  <text x="28" y="47" font-size="28" font-weight="600" fill="#102743">更正交辦後，怎麼確認 E4 已經開跑？</text>
+  <path d="M28 65 H92" stroke="#0078fc" stroke-width="4"/>
+  <text x="932" y="45" text-anchor="end" font-size="18" fill="#476582">教學案例</text>
+
+  <g fill="#e2efff" stroke="#b9cce3">
+    <rect x="28" y="84" width="194" height="44" rx="7"/>
+    <rect x="258" y="84" width="194" height="44" rx="7"/>
+    <rect x="493" y="84" width="194" height="44" rx="7"/>
+    <rect x="728" y="84" width="194" height="44" rx="7"/>
+  </g>
+  <g text-anchor="middle" font-size="21" fill="#0066d6" font-weight="600">
+    <text x="125" y="113">協調者</text>
+    <text x="355" y="113">Worker B</text>
+    <text x="590" y="113">測試服務</text>
+    <text x="825" y="113">Worker C</text>
+  </g>
+
+  <rect x="20" y="302" width="920" height="122" rx="7" fill="#e2efff"/>
+  <path d="M125 128 V228 M355 128 V350 M590 128 V474 M825 128 V500" fill="none" stroke="#adc4df" stroke-width="2" stroke-dasharray="5 6"/>
+  <g fill="#fff" stroke="#b9cce3">
+    <rect x="495" y="151" width="190" height="46" rx="7"/>
+    <rect x="730" y="151" width="190" height="46" rx="7"/>
+    <rect x="250" y="238" width="210" height="46" rx="7"/>
+    <rect x="466" y="365" width="248" height="46" rx="7" stroke="#0078fc"/>
+    <rect x="681" y="496" width="251" height="72" rx="7" stroke="#0078fc"/>
+  </g>
+  <g fill="#102743" text-anchor="middle" font-size="20">
+    <text x="240" y="157">存好報告即可清理</text>
+    <text x="590" y="181">E2 持有環境</text>
+    <text x="825" y="181">E4 仍在排隊</text>
+    <text x="240" y="207">回覆「收到」</text>
+    <text x="355" y="268">保存 E2 報告</text>
+    <text x="472" y="332">同意清理測試訂單</text>
+    <text x="590" y="395" fill="#0066d6" font-weight="600">清理完成，E2 釋放環境</text>
+    <text x="708" y="459">把環境交給 E4</text>
+    <text x="806" y="523">確認 E4 載入 R2</text>
+    <text x="806" y="552" fill="#0066d6" font-weight="600">送出缺少門牌的地址</text>
+  </g>
+  <g fill="none" stroke="#0066d6" stroke-width="2.5" marker-end="url(#arrow)">
+    <path d="M125 170 H352"/>
+    <path d="M355 220 H128"/>
+    <path d="M355 345 H587"/>
+    <path d="M590 472 H822"/>
+  </g>
+
+  <g fill="#0066d6">
+    <circle cx="47" cy="261" r="16"/>
+    <circle cx="47" cy="388" r="16"/>
+    <circle cx="47" cy="532" r="16"/>
+  </g>
+  <g font-size="19" font-weight="600" text-anchor="middle" fill="#fff">
+    <text x="47" y="268">1</text>
+    <text x="47" y="395">2</text>
+    <text x="47" y="539">3</text>
+  </g>
+  <g font-size="20" font-weight="600" fill="#102743">
+    <text x="77" y="268">B 已收到更正信</text>
+    <text x="77" y="395">共用環境已釋放</text>
+    <text x="77" y="539">E4 已開始測試</text>
+  </g>
+  <path d="M248 388 H448 M230 532 H663" fill="none" stroke="#91b4dc" stroke-width="2" stroke-dasharray="4 6"/>
+  <text x="480" y="600" font-size="19" fill="#476582" text-anchor="middle">仍待確認服務是否因缺少門牌而拒絕這筆地址，Task 尚未結案。</text>
+</svg>

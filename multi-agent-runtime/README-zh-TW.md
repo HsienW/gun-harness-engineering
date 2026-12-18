@@ -16,11 +16,11 @@ Worker 重啟後仍出現在同一個終端視窗，舊程序的退出事件卻�
 
 ## Effects and Recovery 副作用與恢復
 
-[副作用與恢復](./effects-and-recovery/README-zh-TW.md) 從兩位 Worker 接手同一份共享測試檔談起。原交辦缺少回信時，接手者怎麼查出前一次寫入的結果，再決定是否補做？
+[副作用與恢復](./effects-and-recovery/README-zh-TW.md) 從改派後的共享檔案追到平台重啟後仍在執行的遠端測試，核對哪些成果可以沿用、哪些作業還要等，以及哪些案例需要補跑。
 
 ## Events and Operations 事件與維運
 
-[事件與維運](./events-and-operations/README-zh-TW.md) 從 T17 的兩封 `done` 回信追查交辦與交付版本，說明值班時如何核對回信數、實際寫入次數與交付筆數。
+[事件與維運](./events-and-operations/README-zh-TW.md) 從 T17 的兩封 `done` 回信追查實際寫入次數與交付筆數，再看三位 Worker 都還在線時，值班者如何從交辦信與測試佇列查出工作卡在哪一步。
 
 ## 實作參照
 
