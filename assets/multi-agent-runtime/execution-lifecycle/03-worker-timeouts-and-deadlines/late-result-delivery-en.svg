@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 464" role="img" aria-labelledby="title desc" lang="en" font-family="Segoe UI, Arial, sans-serif">
+  <title id="title">E4 finishes at the same time. When does the reply arrive?</title>
+  <desc id="desc">In both cases, the first wait ends at 09:20:30 and E4 finishes at 09:20:42. In case A, the coordinator gets the reply at 09:20:47, verifies the results, and delivers them at 09:20:54. In case B, the reply arrives at 09:21:08, after the 09:21:00 deadline. Check what the user actually received by the deadline.</desc>
+  <rect x="1" y="1" width="958" height="462" rx="7" fill="#f5f8fc" stroke="#b9cce3"/>
+  <text x="28" y="47" font-size="28" font-weight="600" fill="#102743">E4 finishes at the same time. When does the reply arrive?</text>
+  <path d="M28 65 H92" stroke="#0078fc" stroke-width="4"/>
+  <text x="932" y="45" text-anchor="end" font-size="18" fill="#476582">Example</text>
+
+  <!-- Both rows use x=160 at 09:20:30 and 18.5 units per second. -->
+  <rect x="26" y="82" width="908" height="316" rx="7" fill="#fff" stroke="#cfdded"/>
+  <rect x="530" y="83" width="185" height="314" fill="#e2efff"/>
+  <path d="M160 143 V382 M530 143 V382" fill="none" stroke="#9ab6d6" stroke-width="1.8" stroke-dasharray="5 5"/>
+  <path d="M715 143 V382" stroke="#0066d6" stroke-width="2.2" stroke-dasharray="5 5"/>
+  <g text-anchor="middle" font-size="18" fill="#476582">
+    <text x="160" y="109">First wait ends</text>
+    <text x="530" y="109">Planned review</text>
+    <text x="715" y="109" fill="#0066d6" font-weight="600">Delivery deadline</text>
+    <g font-weight="600" fill="#102743">
+      <text x="160" y="134">09:20:30</text>
+      <text x="530" y="134">09:20:50</text>
+      <text x="715" y="134" fill="#0066d6">09:21:00</text>
+    </g>
+  </g>
+  <path d="M42 269 H918" stroke="#cfdded"/>
+  <g text-anchor="middle" font-weight="600" font-size="21" fill="#0066d6">
+    <text x="88" y="212">Case A</text>
+    <text x="88" y="333">Case B</text>
+  </g>
+  <path d="M160 205 H896 M160 326 H896" stroke="#c9dbef" stroke-width="3" fill="none"/>
+  <path d="M160 205 H382 M160 326 H382" stroke="#719ac9" stroke-width="4" fill="none"/>
+  <path d="M382 205 H474.5 M382 326 H863" stroke="#0066d6" stroke-width="3" stroke-dasharray="7 5" fill="none"/>
+  <path d="M474.5 205 H604" stroke="#0066d6" stroke-width="4"/>
+  <g fill="#fff" stroke="#476582" stroke-width="3">
+    <circle cx="382" cy="205" r="7"/>
+    <circle cx="382" cy="326" r="7"/>
+  </g>
+  <g fill="#0066d6">
+    <circle cx="474.5" cy="205" r="8"/>
+    <circle cx="863" cy="326" r="8"/>
+    <path d="M604 195 L614 205 L604 215 L594 205 Z"/>
+  </g>
+  <g font-size="18" fill="#102743" text-anchor="middle">
+    <text x="382" y="186" text-anchor="end">09:20:42   E4 finishes</text>
+    <text x="382" y="307" text-anchor="end">09:20:42   E4 finishes</text>
+    <g font-weight="600" fill="#0066d6">
+      <text x="474.5" y="236">09:20:47</text>
+      <text x="474.5" y="258" font-size="15">“done” arrives</text>
+      <text x="604" y="163">09:20:54</text>
+      <text x="604" y="186">Delivered</text>
+      <text x="863" y="357">09:21:08</text>
+      <text x="863" y="379" font-size="15">“done” arrives</text>
+    </g>
+    <text x="289" y="244" fill="#476582">Reply 3 s before review</text>
+    <text x="308" y="365" fill="#476582">Reply 8 s after the deadline</text>
+    <text x="622.5" y="366" fill="#0059b9">No reply yet</text>
+  </g>
+  <text x="480" y="436" text-anchor="middle" font-size="18" fill="#102743">Record test completion, reply arrival, and delivery to the user separately at handover.</text>
+</svg>
