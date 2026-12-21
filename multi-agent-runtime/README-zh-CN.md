@@ -8,7 +8,7 @@ Worker 重启后仍在同一个终端窗口中，旧进程的退出事件却可�
 
 ## Execution Lifecycle 执行生命周期
 
-[执行生命周期](./execution-lifecycle/README-zh-CN.md) 从改派或发出停止请求后才收到的回信入手，查清哪次指派仍然有效、正在运行的测试如何结束，以及能否继续派工。
+[执行生命周期](./execution-lifecycle/README-zh-CN.md) 从改派、停止请求和等待回复超时入手，查清哪次指派仍然有效、测试是否已结束，以及在整个 Task 的交付期限前还能等多久。
 
 ## Model and Tool Execution 模型与工具执行
 

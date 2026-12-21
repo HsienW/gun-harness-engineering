@@ -8,7 +8,7 @@ A worker restarts in the same terminal window just as the old process reports it
 
 ## Execution Lifecycle
 
-[Execution Lifecycle](./execution-lifecycle/README.md) follows replies that arrive after a reassignment or a stop request. Check which assignment is still current, how the test ended, and whether the coordinator can dispatch more work.
+[Execution Lifecycle](./execution-lifecycle/README.md) covers reassignment, stop requests, and reply timeouts. Check which assignment is still current, whether the test has finished, and how much longer the coordinator can wait before the task is due.
 
 ## Model and Tool Execution
 
