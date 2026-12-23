@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 444" role="img" aria-labelledby="title desc" lang="en" font-family="Segoe UI, Arial, sans-serif">
+  <title id="title">Two slots are free. Why can only one request start?</title>
+  <desc id="desc">The task has 3,000 tokens. If A retries first, it reserves 2,000. Neither B nor C can use the second slot with only 1,000 tokens left. If B and C go first, they reserve 1,600 and 1,200 tokens and can prepare both reports at once. A stays in the queue.</desc>
+  <rect x="1" y="1" width="958" height="442" rx="7" fill="#f5f8fc" stroke="#b9cce3"/>
+  <text x="28" y="47" font-size="28" font-weight="600" fill="#102743">Two slots are free. Why can only one request start?</text>
+  <path d="M28 65 H92" stroke="#0078fc" stroke-width="4"/>
+  <text x="932" y="45" text-anchor="end" font-size="18" fill="#476582">Example</text>
+  <text x="28" y="103" font-size="20" fill="#102743">At 09:20:46, both slots are free and the task has <tspan font-weight="600" fill="#0066d6">3,000 tokens</tspan> left.</text>
+
+  <g fill="#fff" stroke="#cfdded">
+    <rect x="26" y="126" width="444" height="294" rx="7"/>
+    <rect x="490" y="126" width="444" height="294" rx="7"/>
+  </g>
+  <g text-anchor="middle" font-size="22" font-weight="600" fill="#102743">
+    <text x="248" y="163">A retries first</text>
+    <text x="712" y="163">B and C prepare their reports first</text>
+  </g>
+
+  <!-- Equal-sized slots represent concurrency, independent of Token reservations. -->
+  <g fill="#e2efff" stroke="#a9caf2">
+    <rect x="46" y="182" width="196" height="85" rx="6"/>
+    <rect x="254" y="182" width="196" height="85" rx="6" fill="#fff" stroke="#729bc8" stroke-width="1.6" stroke-dasharray="6 5"/>
+    <rect x="510" y="182" width="196" height="85" rx="6"/>
+    <rect x="718" y="182" width="196" height="85" rx="6"/>
+  </g>
+  <g text-anchor="middle" font-size="18" fill="#476582">
+    <text x="144" y="213">Slot 1</text>
+    <text x="352" y="213">Slot 2</text>
+    <text x="608" y="213">Slot 1</text>
+    <text x="816" y="213">Slot 2</text>
+    <g font-size="20" font-weight="600" fill="#102743">
+      <text x="144" y="246">A’s appendix</text>
+      <text x="352" y="246" fill="#476582">Idle</text>
+      <text x="608" y="246">B’s E2 report</text>
+      <text x="816" y="246">C’s E4 report</text>
+    </g>
+  </g>
+
+  <!-- Both bars use 13 units per 100 Tokens. -->
+  <g font-size="18" fill="#476582">
+    <text x="53" y="303">2,000 reserved</text>
+    <text x="517" y="303">1,600 + 1,200 reserved</text>
+    <g text-anchor="end" font-weight="600" fill="#0066d6">
+      <text x="443" y="303">1,000 left</text>
+      <text x="907" y="303">200 left</text>
+    </g>
+  </g>
+  <g fill="#bfdcff">
+    <rect x="53" y="316" width="260" height="19"/>
+    <rect x="517" y="316" width="208" height="19"/>
+    <rect x="725" y="316" width="156" height="19"/>
+  </g>
+  <path d="M725 316 V335" stroke="#fff" stroke-width="2"/>
+  <g fill="none" stroke="#729bc8" stroke-width="1.4">
+    <rect x="313" y="316" width="130" height="19"/>
+    <rect x="881" y="316" width="26" height="19"/>
+  </g>
+  <g text-anchor="middle" font-size="19" fill="#102743">
+    <text x="248" y="372" font-weight="600">B and C both wait</text>
+    <text x="248" y="399" fill="#476582">Even C needs 1,200 tokens to start.</text>
+    <text x="712" y="372" font-weight="600" fill="#0066d6">Both reports can start at once</text>
+    <text x="712" y="399" fill="#476582">A’s request stays in the queue.</text>
+  </g>
+</svg>

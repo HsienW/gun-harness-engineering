@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 438" role="img" aria-labelledby="title desc" lang="en" font-family="Segoe UI, Arial, sans-serif">
+  <title id="title">How many tokens are left after B and C finish?</title>
+  <desc id="desc">Each row shows 3,000 tokens. B and C reserve 2,800, leaving 200 available. B uses 1,400 while C still holds 1,200 in reserve, leaving 400. C uses 1,000. Together they use 2,400, leaving only 600, too few for A to retry.</desc>
+  <rect x="1" y="1" width="958" height="436" rx="7" fill="#f5f8fc" stroke="#b9cce3"/>
+  <text x="28" y="47" font-size="28" font-weight="600" fill="#102743">How many tokens are left after B and C finish?</text>
+  <path d="M28 65 H92" stroke="#0078fc" stroke-width="4"/>
+  <text x="932" y="45" text-anchor="end" font-size="18" fill="#476582">Example</text>
+
+  <rect x="26" y="82" width="908" height="294" rx="7" fill="#fff" stroke="#cfdded"/>
+  <g font-size="18" fill="#476582">
+    <rect x="46" y="104" width="19" height="16" rx="2" fill="#0066d6"/>
+    <text x="75" y="119">Used</text>
+    <rect x="164" y="104" width="19" height="16" rx="2" fill="#bfdcff"/>
+    <text x="193" y="119">Reserved</text>
+    <rect x="318" y="104" width="19" height="16" rx="2" fill="#fff" stroke="#729bc8" stroke-width="1.5"/>
+    <text x="347" y="119">Available</text>
+    <text x="910" y="119" text-anchor="end">3,000 tokens per row</text>
+  </g>
+  <path d="M46 136 H914" stroke="#cfdded"/>
+  <g font-size="20" font-weight="600" fill="#102743">
+    <text x="46" y="187">B and C start</text>
+    <text x="46" y="250">B finishes</text>
+    <text x="46" y="328">C finishes</text>
+    <g font-size="17" font-weight="400" fill="#476582">
+      <text x="46" y="275">200 released</text>
+      <text x="46" y="353">200 released</text>
+    </g>
+  </g>
+
+  <!-- 3,000 Tokens span 720 units. Each 200 released adds 48 units to the white segment. -->
+  <g text-anchor="middle" font-size="19" font-weight="600" fill="#102743">
+    <g id="sent">
+      <rect x="190" y="156" width="672" height="48" fill="#bfdcff"/>
+      <rect x="862" y="156" width="48" height="48" fill="#fff" stroke="#729bc8" stroke-width="1.5"/>
+      <text x="526" y="187">B and C reserve 2,800</text>
+      <text x="886" y="187" fill="#0066d6">200</text>
+    </g>
+    <g id="b-finished">
+      <rect x="190" y="234" width="336" height="48" fill="#0066d6"/>
+      <rect x="526" y="234" width="288" height="48" fill="#bfdcff"/>
+      <rect x="814" y="234" width="96" height="48" fill="#fff" stroke="#729bc8" stroke-width="1.5"/>
+      <text x="358" y="265" fill="#fff">B used 1,400</text>
+      <text x="670" y="265">C holds 1,200</text>
+      <text x="862" y="265" fill="#0066d6">400</text>
+    </g>
+    <g id="c-finished">
+      <rect x="190" y="312" width="576" height="48" fill="#0066d6"/>
+      <rect x="766" y="312" width="144" height="48" fill="#fff" stroke="#729bc8" stroke-width="1.5"/>
+      <text x="478" y="343" fill="#fff">B and C used 2,400 in total</text>
+      <text x="838" y="343" fill="#0066d6">600</text>
+    </g>
+  </g>
+  <text x="480" y="414" text-anchor="middle" font-size="20" fill="#102743">Both slots are free. The task has <tspan fill="#0066d6" font-weight="600">600</tspan> tokens left, but A needs <tspan font-weight="600">2,000</tspan> to retry.</text>
+</svg>
