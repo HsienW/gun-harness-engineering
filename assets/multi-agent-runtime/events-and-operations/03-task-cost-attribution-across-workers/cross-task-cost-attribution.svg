@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 490" role="img" aria-labelledby="title desc" lang="zh-TW" font-family="Microsoft JhengHei, Noto Sans TC, sans-serif">
+  <title id="title">Q52 同時服務兩筆 Task，費用怎麼分？</title>
+  <desc id="desc">A 到 D 的 0.87 美元加上 E 的 Q51 共 0.89 美元，直接歸屬 T18。E 的 Q52 只呼叫一次，共用費用 0.06 美元。若團隊同意平分，T18 計 0.92，T19 分得 0.03，合計仍為 0.95 美元。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#0066d6"/>
+    </marker>
+  </defs>
+  <rect x="1" y="1" width="958" height="488" rx="7" fill="#f5f8fc" stroke="#b9cce3"/>
+  <text x="28" y="46" font-size="28" font-weight="600" fill="#102743">Q52 同時服務兩筆 Task，費用怎麼分？</text>
+  <path d="M28 64 H92" stroke="#0078fc" stroke-width="4"/>
+  <text x="932" y="45" text-anchor="end" font-size="18" fill="#476582">教學案例｜金額單位為美元</text>
+  <g text-anchor="middle" font-size="20" font-weight="600" fill="#102743">
+    <text x="150" y="110">模型費用來源</text>
+    <text x="472" y="110">依請求用途歸屬</text>
+    <text x="807" y="110" fill="#0066d6">假設團隊同意平分</text>
+  </g>
+  <g fill="#fff" stroke="#b9cce3">
+    <rect x="26" y="132" width="248" height="66" rx="7"/>
+    <rect x="26" y="214" width="248" height="66" rx="7"/>
+    <rect x="26" y="309" width="248" height="80" rx="7"/>
+    <rect x="340" y="152" width="264" height="108" rx="7" fill="#e2efff"/>
+    <rect x="340" y="297" width="264" height="104" rx="7"/>
+    <rect x="680" y="152" width="254" height="108" rx="7" fill="#e2efff"/>
+    <rect x="680" y="297" width="254" height="104" rx="7" fill="#e2efff"/>
+  </g>
+  <g fill="none" stroke="#0066d6" stroke-width="2.2" marker-end="url(#arrow)">
+    <path d="M274 165 H306 V181 H338"/>
+    <path d="M274 247 H306 V231 H338"/>
+    <path d="M274 349 H338"/>
+    <path d="M604 183 H678"/>
+    <path d="M604 349 H678" stroke-dasharray="6 5"/>
+    <path d="M604 349 H642 V232 H678" stroke-dasharray="6 5"/>
+  </g>
+  <g font-size="19" fill="#102743">
+    <text x="44" y="172">Worker A～D</text>
+    <text x="44" y="254">Worker E・Q51</text>
+    <text x="44" y="345">Worker E・Q52</text>
+    <text x="44" y="374" font-size="17" fill="#476582">只呼叫一次模型</text>
+    <g text-anchor="end" font-weight="600" font-size="21">
+      <text x="255" y="172">0.87</text>
+      <text x="255" y="254">0.02</text>
+      <text x="255" y="345">0.06</text>
+    </g>
+  </g>
+  <g text-anchor="middle" fill="#102743" font-size="20" font-weight="600">
+    <text x="472" y="193">直接歸屬 T18</text>
+    <text x="472" y="232" fill="#0059b9">0.87 + 0.02 = 0.89</text>
+    <text x="472" y="338">T18 和 T19 共用</text>
+    <text x="472" y="376">0.06 待分攤</text>
+    <text x="807" y="193">T18</text>
+    <text x="807" y="232" fill="#0066d6">0.89 + 0.03 = 0.92</text>
+    <text x="807" y="338">T19</text>
+    <text x="807" y="376" fill="#0066d6">分得 0.03</text>
+  </g>
+  <path d="M26 423 H934" stroke="#b9cce3"/>
+  <text x="480" y="463" text-anchor="middle" font-size="20" fill="#102743">分攤前 0.89 + 0.06　＝　分攤後 0.92 + 0.03　＝　<tspan font-weight="600" fill="#0066d6">0.95 美元</tspan></text>
+</svg>
