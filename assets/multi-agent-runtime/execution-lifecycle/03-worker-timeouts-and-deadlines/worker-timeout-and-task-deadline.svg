@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 458" role="img" aria-labelledby="title desc" lang="zh-TW" font-family="Microsoft JhengHei, Noto Sans TC, sans-serif">
+  <title id="title">協調者等了 30 秒，E4 為什麼只跑了 5 秒？</title>
+  <desc id="desc">09:20:00 寄信後，送件花了 5 秒，E4 排隊 20 秒，到 09:20:25 才開跑。09:20:30 首次等待到期，還能等回信 20 秒，最後 10 秒留給驗收與交付。虛線延伸到 E4 的執行上限 09:21:05，比 Task 交付期限晚 5 秒。</desc>
+  <rect x="1" y="1" width="958" height="456" rx="7" fill="#f5f8fc" stroke="#b9cce3"/>
+  <text x="28" y="47" font-size="28" font-weight="600" fill="#102743">協調者等了 30 秒，E4 為什麼只跑了 5 秒？</text>
+  <path d="M28 65 H92" stroke="#0078fc" stroke-width="4"/>
+  <text x="932" y="45" text-anchor="end" font-size="18" fill="#476582">教學案例</text>
+
+  <!-- 09:20:00 starts at x=166. Each second spans 11 units. -->
+  <rect x="26" y="82" width="908" height="317" rx="7" fill="#fff" stroke="#cfdded"/>
+  <g text-anchor="middle" font-size="18" fill="#476582">
+    <text x="166" y="109">寄出交辦</text>
+    <text x="496" y="109" font-weight="600" fill="#0066d6">首次等待到期</text>
+    <text x="716" y="109">預定驗收</text>
+    <text x="826" y="109">交付期限</text>
+    <g font-weight="600" fill="#102743">
+      <text x="166" y="134">09:20:00</text>
+      <text x="496" y="134" fill="#0066d6">09:20:30</text>
+      <text x="716" y="134">09:20:50</text>
+      <text x="826" y="134">09:21:00</text>
+    </g>
+  </g>
+  <path d="M166 143 V326 M716 143 V329 M826 143 V329" fill="none" stroke="#9ab6d6" stroke-width="1.8" stroke-dasharray="5 5"/>
+  <path d="M496 143 V329" stroke="#0066d6" stroke-width="2" stroke-dasharray="5 5"/>
+  <g font-size="20" font-weight="600" fill="#102743">
+    <text x="44" y="183">Task 60 秒</text>
+    <text x="44" y="248">協調者</text>
+    <text x="44" y="313">送件與測試</text>
+  </g>
+  <g fill="#e2efff">
+    <rect x="166" y="155" width="660" height="42" rx="6"/>
+    <rect x="166" y="220" width="550" height="42" rx="6"/>
+    <rect x="166" y="285" width="330" height="42" rx="6"/>
+  </g>
+  <path d="M716 155 H820 Q826 155 826 161 V191 Q826 197 820 197 H716Z" fill="#afd3ff"/>
+  <path d="M172 220 H496 V262 H172 Q166 262 166 256 V226 Q166 220 172 220Z" fill="#bfdcff"/>
+  <path d="M221 285 H441 V327 H221Z" fill="#bfdcff"/>
+  <path d="M441 285 H496 V327 H441Z" fill="#0066d6"/>
+  <g text-anchor="middle" fill="#102743" font-size="19" font-weight="600">
+    <text x="441" y="183">預留 50 秒取得結果</text>
+    <text x="771" y="183" font-size="17">驗收 10 秒</text>
+    <text x="331" y="248">首次等回信 30 秒</text>
+    <text x="606" y="248" fill="#0059b9">還能等 20 秒</text>
+    <text x="193.5" y="313" font-size="18">5 秒</text>
+    <text x="331" y="313">排隊 20 秒</text>
+    <text x="468.5" y="313" font-size="18" fill="#fff">5 秒</text>
+  </g>
+  <path d="M496 306 H881" stroke="#0066d6" stroke-width="2.5" stroke-dasharray="7 6"/>
+  <path d="M881 294 V318" stroke="#0066d6" stroke-width="3"/>
+  <g stroke="#729bc8" stroke-width="1.7" fill="none">
+    <path d="M193.5 327 V341"/>
+    <path d="M468.5 327 V341"/>
+  </g>
+  <g text-anchor="middle" font-size="18" fill="#476582">
+    <text x="193.5" y="363">送件</text>
+    <text x="468.5" y="363" font-weight="600" fill="#0066d6">E4 已執行</text>
+    <text x="468.5" y="386">09:20:25 開跑</text>
+    <text x="881" y="348" text-anchor="end" fill="#0066d6" font-weight="600">執行上限 09:21:05</text>
+    <text x="881" y="376" text-anchor="end">從開跑起最多 40 秒</text>
+  </g>
+  <text x="480" y="435" text-anchor="middle" font-size="20" fill="#102743">若 E4 跑滿 40 秒，測試結束時就已超過交付期限 <tspan fill="#0066d6" font-weight="600">5 秒</tspan>。</text>
+</svg>

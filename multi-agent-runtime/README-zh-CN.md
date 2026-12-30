@@ -8,15 +8,15 @@ Worker 重启后仍在同一个终端窗口中，旧进程的退出事件却可�
 
 ## Execution Lifecycle 执行生命周期
 
-[执行生命周期](./execution-lifecycle/README-zh-CN.md) 从改派或发出停止请求后才收到的回信入手，查清哪次指派仍然有效、正在运行的测试如何结束，以及能否继续派工。
+[执行生命周期](./execution-lifecycle/README-zh-CN.md) 从改派、停止请求和等待回复超时入手，查清哪次指派仍然有效、测试是否已结束，以及在整个 Task 的交付期限前还能等多久。
 
 ## Model and Tool Execution 模型与工具执行
 
-[模型与工具执行](./model-and-tool-execution/README-zh-CN.md) 从 Worker 的回信追查 CLI 实际执行的命令，核对测试用例和受测版本，再看两位 Worker 共用测试环境时，谁决定执行顺序。
+[模型与工具执行](./model-and-tool-execution/README-zh-CN.md) 从 Worker 的回信追查 CLI 实际执行的命令，核对测试用例和受测版本，再看多位 Worker 如何轮流使用测试环境，以及平台如何为模型请求分配并发名额和 Token 预算。
 
 ## Effects and Recovery 副作用与恢复
 
-[副作用与恢复](./effects-and-recovery/README-zh-CN.md) 从改派后的共享文件讲到平台重启后仍在运行的远程测试，核实哪些成果可以沿用、哪些作业还要等，以及哪些用例需要重跑。
+[副作用与恢复](./effects-and-recovery/README-zh-CN.md) 从改派后的共享文件讲到平台重启后仍在运行的远程测试，核实哪些成果可以沿用、哪些用例需要重跑。如果测试意外创建了订单，再看谁能接手取消，以及如何分别确认补偿结果和验收结果。
 
 ## Events and Operations 事件与运维
 

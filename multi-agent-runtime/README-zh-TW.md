@@ -12,11 +12,11 @@ Worker 重啟後仍出現在同一個終端視窗，舊程序的退出事件卻�
 
 ## Model and Tool Execution 模型與工具執行
 
-[模型與工具執行](./model-and-tool-execution/README-zh-TW.md) 從 Worker 的回信追到 CLI 實際執行的命令，核對測試案例與版本，再看兩位 Worker 共用測試環境時，誰決定執行順序。
+[模型與工具執行](./model-and-tool-execution/README-zh-TW.md) 從 Worker 的回信追到 CLI 實際執行的命令，核對測試案例與版本，再看多位 Worker 如何輪流使用測試環境，以及平台如何分配模型請求的併發名額與 Token 預算。
 
 ## Effects and Recovery 副作用與恢復
 
-[副作用與恢復](./effects-and-recovery/README-zh-TW.md) 從改派後的共享檔案追到平台重啟後仍在執行的遠端測試，核對哪些成果可以沿用、哪些作業還要等，以及哪些案例需要補跑。
+[副作用與恢復](./effects-and-recovery/README-zh-TW.md) 從改派後的共享檔案追到平台重啟後仍在執行的遠端測試，核對哪些成果可以沿用、哪些案例需要補跑。若測試意外建立訂單，再看誰能接手取消，以及如何分別確認補償與驗收結果。
 
 ## Events and Operations 事件與維運
 

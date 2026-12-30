@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 464" role="img" aria-labelledby="title desc" lang="zh-TW" font-family="Microsoft JhengHei, Noto Sans TC, sans-serif">
+  <title id="title">E4 同時完成，回信晚到會影響交付嗎？</title>
+  <desc id="desc">兩種情境的首次等待都在 09:20:30 到期，E4 都在 09:20:42 完成。情境 A 於 09:20:47 收到 done，核對交辦、版本與結果後在 09:20:54 交付。情境 B 直到 09:21:08 才收到 done，已過 09:21:00 的交付期限，需另查期限前交付的內容。</desc>
+  <rect x="1" y="1" width="958" height="462" rx="7" fill="#f5f8fc" stroke="#b9cce3"/>
+  <text x="28" y="47" font-size="28" font-weight="600" fill="#102743">E4 同時完成，回信晚到會影響交付嗎？</text>
+  <path d="M28 65 H92" stroke="#0078fc" stroke-width="4"/>
+  <text x="932" y="45" text-anchor="end" font-size="18" fill="#476582">教學案例</text>
+
+  <!-- Both rows use x=160 at 09:20:30 and 18.5 units per second. -->
+  <rect x="26" y="82" width="908" height="316" rx="7" fill="#fff" stroke="#cfdded"/>
+  <rect x="530" y="83" width="185" height="314" fill="#e2efff"/>
+  <path d="M160 143 V382 M530 143 V382" fill="none" stroke="#9ab6d6" stroke-width="1.8" stroke-dasharray="5 5"/>
+  <path d="M715 143 V382" stroke="#0066d6" stroke-width="2.2" stroke-dasharray="5 5"/>
+  <g text-anchor="middle" font-size="18" fill="#476582">
+    <text x="160" y="109">首次等待到期</text>
+    <text x="530" y="109">預定驗收</text>
+    <text x="715" y="109" fill="#0066d6" font-weight="600">交付期限</text>
+    <g font-weight="600" fill="#102743">
+      <text x="160" y="134">09:20:30</text>
+      <text x="530" y="134">09:20:50</text>
+      <text x="715" y="134" fill="#0066d6">09:21:00</text>
+    </g>
+  </g>
+  <path d="M42 269 H918" stroke="#cfdded"/>
+  <g text-anchor="middle" font-weight="600" font-size="21" fill="#0066d6">
+    <text x="88" y="212">情境 A</text>
+    <text x="88" y="333">情境 B</text>
+  </g>
+  <path d="M160 205 H896 M160 326 H896" stroke="#c9dbef" stroke-width="3" fill="none"/>
+  <path d="M160 205 H382 M160 326 H382" stroke="#719ac9" stroke-width="4" fill="none"/>
+  <path d="M382 205 H474.5 M382 326 H863" stroke="#0066d6" stroke-width="3" stroke-dasharray="7 5" fill="none"/>
+  <path d="M474.5 205 H604" stroke="#0066d6" stroke-width="4"/>
+  <g fill="#fff" stroke="#476582" stroke-width="3">
+    <circle cx="382" cy="205" r="7"/>
+    <circle cx="382" cy="326" r="7"/>
+  </g>
+  <g fill="#0066d6">
+    <circle cx="474.5" cy="205" r="8"/>
+    <circle cx="863" cy="326" r="8"/>
+    <path d="M604 195 L614 205 L604 215 L594 205 Z"/>
+  </g>
+  <g font-size="18" fill="#102743" text-anchor="middle">
+    <text x="382" y="186" text-anchor="end">09:20:42　E4 完成</text>
+    <text x="382" y="307" text-anchor="end">09:20:42　E4 完成</text>
+    <g font-weight="600" fill="#0066d6">
+      <text x="474.5" y="236">09:20:47</text>
+      <text x="474.5" y="258">收到 done</text>
+      <text x="604" y="163">09:20:54</text>
+      <text x="604" y="186">完成交付</text>
+      <text x="863" y="357">09:21:08</text>
+      <text x="863" y="379">收到 done</text>
+    </g>
+    <text x="289" y="244" fill="#476582">驗收前 3 秒收到回信</text>
+    <text x="308" y="365" fill="#476582">交付期限過後 8 秒才收到回信</text>
+    <text x="622.5" y="366" fill="#0059b9">期限前仍未收信</text>
+  </g>
+  <text x="480" y="436" text-anchor="middle" font-size="20" fill="#102743">交班時分開記下測試完成、收到回信與實際交付的時間。</text>
+</svg>

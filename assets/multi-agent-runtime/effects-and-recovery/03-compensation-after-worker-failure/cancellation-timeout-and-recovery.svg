@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 536" role="img" aria-labelledby="title desc" lang="zh-TW" font-family="Microsoft JhengHei, Noto Sans TC, sans-serif">
+  <title id="title">B 沒收到回應，訂單取消了嗎？</title>
+  <desc id="desc">B 登記 K17 並要求取消 O17。訂單服務已完成取消，回應卻在途中遺失。B 逾時退出後，獲授權的接手者用 K17 查詢，確認 O17 已取消且未建立出貨單，補登結果，沒有再次送出取消請求。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#0066d6"/>
+    </marker>
+  </defs>
+  <rect x="1" y="1" width="958" height="534" rx="7" fill="#f5f8fc" stroke="#b9cce3"/>
+  <text x="28" y="46" font-size="28" font-weight="600" fill="#102743">B 沒收到回應，訂單取消了嗎？</text>
+  <path d="M28 64 H92" stroke="#0078fc" stroke-width="4"/>
+  <text x="932" y="45" text-anchor="end" font-size="18" fill="#476582">教學案例｜取消操作 K17</text>
+  <rect x="26" y="84" width="908" height="387" rx="7" fill="#fff" stroke="#cfdded"/>
+  <g fill="#e2efff" stroke="#b9cce3">
+    <rect x="46" y="101" width="188" height="44" rx="6"/>
+    <rect x="386" y="101" width="188" height="44" rx="6"/>
+    <rect x="707" y="101" width="226" height="44" rx="6" transform="translate(-18 0)"/>
+  </g>
+  <g text-anchor="middle" font-size="20" font-weight="600" fill="#102743">
+    <text x="140" y="130">Worker B</text>
+    <text x="480" y="130">訂單服務</text>
+    <text x="802" y="130">獲授權的接手者</text>
+  </g>
+  <path d="M140 145 V305 M480 145 V449 M802 145 V445" stroke="#9ab6d6" stroke-width="1.7" stroke-dasharray="5 5"/>
+  <g fill="none" stroke="#0066d6" stroke-width="2.3" marker-end="url(#arrow)">
+    <path d="M140 192 H478"/>
+    <path d="M802 353 H482"/>
+    <path d="M480 407 H800"/>
+  </g>
+  <g text-anchor="middle" font-size="19" fill="#102743">
+    <text x="310" y="180">登記 K17，送出取消 O17 的請求</text>
+    <text x="641" y="341">查詢原操作 K17 的結果</text>
+    <text x="641" y="395">O17 已取消，查無出貨單</text>
+  </g>
+  <rect x="347" y="207" width="266" height="42" rx="6" fill="#e2efff" stroke="#a9caf2"/>
+  <text x="480" y="235" text-anchor="middle" font-size="19" font-weight="600" fill="#0059b9">K17 完成，O17 已取消</text>
+  <path d="M480 274 H313" fill="none" stroke="#688fb8" stroke-width="2.3" stroke-dasharray="7 5"/>
+  <path d="M289 266 L305 282 M305 266 L289 282" stroke="#476582" stroke-width="3" stroke-linecap="round"/>
+  <text x="278" y="280" text-anchor="end" font-size="18" fill="#476582">回應遺失</text>
+  <rect x="46" y="305" width="188" height="42" rx="6" fill="#f5f8fc" stroke="#b9cce3"/>
+  <text x="140" y="332" text-anchor="middle" font-size="18" fill="#476582">等候逾時，CLI 退出</text>
+  <rect x="690" y="423" width="224" height="36" rx="6" fill="#e2efff"/>
+  <text x="802" y="448" text-anchor="middle" font-size="18" font-weight="600" fill="#0059b9">補登結果，無須重送</text>
+  <text x="480" y="510" text-anchor="middle" font-size="20" fill="#102743">B 等不到回應時，訂單服務已經完成取消。接手者只查詢了 <tspan fill="#0066d6" font-weight="600">K17</tspan>。</text>
+</svg>

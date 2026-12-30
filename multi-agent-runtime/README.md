@@ -8,15 +8,15 @@ A worker restarts in the same terminal window just as the old process reports it
 
 ## Execution Lifecycle
 
-[Execution Lifecycle](./execution-lifecycle/README.md) follows replies that arrive after a reassignment or a stop request. Check which assignment is still current, how the test ended, and whether the coordinator can dispatch more work.
+[Execution Lifecycle](./execution-lifecycle/README.md) covers reassignment, stop requests, and reply timeouts. Check which assignment is still current, whether the test has finished, and how much longer the coordinator can wait before the task is due.
 
 ## Model and Tool Execution
 
-[Model and Tool Execution](./model-and-tool-execution/README.md) traces a worker’s reply back to the command the CLI ran. Check which test cases ran and which revision they covered, then see who decides which worker goes first when two workers share a test environment.
+[Model and Tool Execution](./model-and-tool-execution/README.md) traces a worker’s reply back to the command the CLI ran. Check which test cases ran and which revision they covered, then see how workers take turns using a shared test environment and how the platform allocates concurrency slots and token budgets for model requests.
 
 ## Effects and Recovery
 
-[Effects and Recovery](./effects-and-recovery/README.md) covers a shared file after reassignment and remote tests that keep running after the platform restarts. Which results can the coordinator reuse, which jobs should it wait for, and which cases need another run?
+[Effects and Recovery](./effects-and-recovery/README.md) follows a shared file after reassignment and remote tests that keep running after the platform restarts. Check which results the coordinator can reuse and which cases need another run. If a test creates an order by mistake, see who can cancel it and how to verify the cancellation separately from the test result.
 
 ## Events and Operations
 
