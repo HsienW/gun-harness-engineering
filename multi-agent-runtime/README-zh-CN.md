@@ -20,7 +20,7 @@ Worker 重启后仍在同一个终端窗口中，旧进程的退出事件却可�
 
 ## Events and Operations 事件与运维
 
-[事件与运维](./events-and-operations/README-zh-CN.md) 从 T17 的两封 `done` 回复追查实际写入次数和交付用例数，再看三位 Worker 都还在运行时，值班人员如何从指派消息和测试队列查出工作卡在哪一步。
+[事件与运维](./events-and-operations/README-zh-CN.md) 从 T17 的两封 `done` 回复追查实际写入次数和交付用例数，再从指派消息和测试队列查出工作卡在哪一步。核对 T18 的模型费用时，还要找回重启前的用量，查清跨 Task 请求的费用如何分摊。
 
 ## 实现参考
 

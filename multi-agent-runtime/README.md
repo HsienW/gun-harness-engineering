@@ -20,7 +20,7 @@ A worker restarts in the same terminal window just as the old process reports it
 
 ## Events and Operations
 
-[Events and Operations](./events-and-operations/README.md) follows two `done` replies for T17 to investigate how many writes succeeded and how many cases the workers delivered. It then shows how the operator uses assignment messages and the test queue to locate a stall while all three workers are still running.
+[Events and Operations](./events-and-operations/README.md) follows two `done` replies for T17 to investigate how many writes succeeded and how many cases the workers delivered. The operator then checks assignment messages and the test queue to locate a stall. To reconcile model costs for T18, the operator recovers usage from before a restart and checks how to split the cost of a request shared by two tasks.
 
 ## Reference implementation
 

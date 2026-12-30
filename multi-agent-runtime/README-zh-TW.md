@@ -20,7 +20,7 @@ Worker 重啟後仍出現在同一個終端視窗，舊程序的退出事件卻�
 
 ## Events and Operations 事件與維運
 
-[事件與維運](./events-and-operations/README-zh-TW.md) 從 T17 的兩封 `done` 回信追查實際寫入次數與交付筆數，再看三位 Worker 都還在線時，值班者如何從交辦信與測試佇列查出工作卡在哪一步。
+[事件與維運](./events-and-operations/README-zh-TW.md) 從 T17 的兩封 `done` 回信追查實際寫入次數與交付筆數，再從交辦信與測試佇列查出工作卡在哪一步。核對 T18 的模型費用時，還要找回重啟前的用量，釐清跨 Task 的請求如何分攤。
 
 ## 實作參照
 
