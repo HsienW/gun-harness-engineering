@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 472" role="img" aria-labelledby="title desc" lang="en" font-family="Segoe UI, Arial, sans-serif">
+  <title id="title">What can canceling O17 still prevent?</title>
+  <desc id="desc">E4 created O17 by mistake. Canceling an unclaimed order keeps the shipping process from taking it. If shipment S8 already exists, someone must stop it separately. In either case, check whether the notification arrived. Canceling the order cannot recall a delivered message.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#0066d6"/>
+    </marker>
+  </defs>
+  <rect x="1" y="1" width="958" height="470" rx="7" fill="#f5f8fc" stroke="#b9cce3"/>
+  <text x="28" y="46" font-size="28" font-weight="600" fill="#102743">What can canceling O17 still prevent?</text>
+  <path d="M28 64 H92" stroke="#0078fc" stroke-width="4"/>
+  <text x="932" y="45" text-anchor="end" font-size="18" fill="#476582">Example | E4 created O17</text>
+  <rect x="220" y="84" width="520" height="50" rx="7" fill="#e2efff" stroke="#b9cce3"/>
+  <text x="480" y="116" text-anchor="middle" font-size="21" font-weight="600" fill="#102743">Has the shipping process claimed O17?</text>
+  <g fill="none" stroke="#0066d6" stroke-width="2" marker-end="url(#arrow)">
+    <path d="M480 134 V155 H248 V177"/>
+    <path d="M480 155 H712 V177"/>
+  </g>
+  <g fill="#fff" stroke="#b9cce3">
+    <rect x="26" y="179" width="444" height="150" rx="7"/>
+    <rect x="490" y="179" width="444" height="150" rx="7"/>
+  </g>
+  <path d="M46 229 H450 M510 229 H914" stroke="#cfdded"/>
+  <g text-anchor="middle" font-size="21" font-weight="600" fill="#102743">
+    <text x="248" y="212">O17 is still in the queue</text>
+    <text x="712" y="212">Shipment S8 already exists</text>
+    <text x="248" y="265" fill="#0066d6">Cancel O17 if it’s still unclaimed</text>
+    <text x="712" y="265" fill="#0066d6">Have an authorized operator stop S8</text>
+    <g font-size="18" font-weight="400" fill="#476582">
+      <text x="248" y="303">Shipping can no longer claim a canceled order.</text>
+      <text x="712" y="303">Check that S8 stopped even if O17 is canceled.</text>
+    </g>
+  </g>
+  <rect x="26" y="349" width="908" height="97" rx="7" fill="#e2efff" stroke="#b9cce3"/>
+  <g fill="none" stroke="#0066d6" stroke-width="2.3" stroke-linejoin="round">
+    <rect x="52" y="382" width="46" height="32" rx="4"/>
+    <path d="M53 385 L75 401 L97 385"/>
+  </g>
+  <text x="122" y="387" font-size="21" font-weight="600" fill="#102743">In either case, check whether the notification reached the recipient</text>
+  <text x="122" y="422" font-size="18" fill="#304f70">Cancellation can’t recall it. Record the message ID and recipient. Is a correction needed?</text>
+</svg>

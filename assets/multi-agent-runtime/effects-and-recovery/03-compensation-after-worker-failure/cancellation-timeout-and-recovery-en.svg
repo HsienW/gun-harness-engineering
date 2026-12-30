@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 536" role="img" aria-labelledby="title desc" lang="en" font-family="Segoe UI, Arial, sans-serif">
+  <title id="title">B got no response. Was the order canceled?</title>
+  <desc id="desc">B records K17 and asks the order service to cancel O17. The service cancels the order, but the response is lost. After B times out and exits, the authorized worker looks up K17, confirms there is no shipment, and records the cancellation without sending it again.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#0066d6"/>
+    </marker>
+  </defs>
+  <rect x="1" y="1" width="958" height="534" rx="7" fill="#f5f8fc" stroke="#b9cce3"/>
+  <text x="28" y="46" font-size="28" font-weight="600" fill="#102743">B got no response. Was the order canceled?</text>
+  <path d="M28 64 H92" stroke="#0078fc" stroke-width="4"/>
+  <text x="932" y="45" text-anchor="end" font-size="18" fill="#476582">Example | Cancellation K17</text>
+  <rect x="26" y="84" width="908" height="387" rx="7" fill="#fff" stroke="#cfdded"/>
+  <g fill="#e2efff" stroke="#b9cce3">
+    <rect x="46" y="101" width="188" height="44" rx="6"/>
+    <rect x="386" y="101" width="188" height="44" rx="6"/>
+    <rect x="707" y="101" width="226" height="44" rx="6" transform="translate(-18 0)"/>
+  </g>
+  <g text-anchor="middle" font-size="20" font-weight="600" fill="#102743">
+    <text x="140" y="130">Worker B</text>
+    <text x="480" y="130">Order service</text>
+    <text x="802" y="130">Authorized worker</text>
+  </g>
+  <path d="M140 145 V305 M480 145 V449 M802 145 V445" stroke="#9ab6d6" stroke-width="1.7" stroke-dasharray="5 5"/>
+  <g fill="none" stroke="#0066d6" stroke-width="2.3" marker-end="url(#arrow)">
+    <path d="M140 192 H478"/>
+    <path d="M802 353 H482"/>
+    <path d="M480 407 H800"/>
+  </g>
+  <g text-anchor="middle" font-size="19" fill="#102743">
+    <text x="310" y="180">Log K17 and ask to cancel O17</text>
+    <text x="641" y="341">Look up the result of K17</text>
+    <text x="641" y="395">O17 canceled, no shipment</text>
+  </g>
+  <rect x="347" y="207" width="266" height="42" rx="6" fill="#e2efff" stroke="#a9caf2"/>
+  <text x="480" y="235" text-anchor="middle" font-size="18" font-weight="600" fill="#0059b9">K17 complete, O17 canceled</text>
+  <path d="M480 274 H313" fill="none" stroke="#688fb8" stroke-width="2.3" stroke-dasharray="7 5"/>
+  <path d="M289 266 L305 282 M305 266 L289 282" stroke="#476582" stroke-width="3" stroke-linecap="round"/>
+  <text x="278" y="280" text-anchor="end" font-size="18" fill="#476582">Response lost</text>
+  <rect x="46" y="305" width="188" height="42" rx="6" fill="#f5f8fc" stroke="#b9cce3"/>
+  <text x="140" y="332" text-anchor="middle" font-size="18" fill="#476582">Timeout, CLI exits</text>
+  <rect x="690" y="423" width="224" height="36" rx="6" fill="#e2efff"/>
+  <text x="802" y="448" text-anchor="middle" font-size="18" font-weight="600" fill="#0059b9">Log result, no retry</text>
+  <text x="480" y="510" text-anchor="middle" font-size="20" fill="#102743">The service canceled the order before B timed out. The next worker only looked up <tspan fill="#0066d6" font-weight="600">K17</tspan>.</text>
+</svg>
