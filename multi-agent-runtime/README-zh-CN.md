@@ -16,7 +16,7 @@ Worker 重启后仍在同一个终端窗口中，旧进程的退出事件却可�
 
 ## Effects and Recovery 副作用与恢复
 
-[副作用与恢复](./effects-and-recovery/README-zh-CN.md) 从改派后的共享文件讲到平台重启后仍在运行的远程测试，核实哪些成果可以沿用、哪些作业还要等，以及哪些用例需要重跑。
+[副作用与恢复](./effects-and-recovery/README-zh-CN.md) 从改派后的共享文件讲到平台重启后仍在运行的远程测试，核实哪些成果可以沿用、哪些用例需要重跑。如果测试意外创建了订单，再看谁能接手取消，以及如何分别确认补偿结果和验收结果。
 
 ## Events and Operations 事件与运维
 

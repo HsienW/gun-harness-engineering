@@ -16,7 +16,7 @@ Worker 重啟後仍出現在同一個終端視窗，舊程序的退出事件卻�
 
 ## Effects and Recovery 副作用與恢復
 
-[副作用與恢復](./effects-and-recovery/README-zh-TW.md) 從改派後的共享檔案追到平台重啟後仍在執行的遠端測試，核對哪些成果可以沿用、哪些作業還要等，以及哪些案例需要補跑。
+[副作用與恢復](./effects-and-recovery/README-zh-TW.md) 從改派後的共享檔案追到平台重啟後仍在執行的遠端測試，核對哪些成果可以沿用、哪些案例需要補跑。若測試意外建立訂單，再看誰能接手取消，以及如何分別確認補償與驗收結果。
 
 ## Events and Operations 事件與維運
 
